@@ -1,5 +1,10 @@
 # ProjectBro Patch Notes
 
+## 0.9.1 (December 29, 2026)
+- Four weaker Bros start stronger.
+- Snack containers no longer burst when you walk into them. They now have health and take a few hits: stand close and your weapons smash them open.
+- New item: the Crowbar breaks snack containers the moment you touch or hit them.
+
 ## 0.9.0 (December 29, 2026)
 - Rebalanced from the ground up: more enemies that fall after a few hits, stronger weapons, and running away no longer gets you through. Later difficulty levels, bosses, weaker Bros and many weak items were adjusted too.
 - Levels come faster early on. Prices, rerolls and rarities follow a new curve, so money still matters late in a run. Selling a weapon returns a quarter of its price.
