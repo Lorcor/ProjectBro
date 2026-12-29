@@ -1,5 +1,22 @@
 # ProjectBro Patch Notes
 
+## 0.9.6 (December 29, 2026)
+- Identical weapons now each count towards the weapon set bonus.
+- Item balance: about 30 weak items are better now, poison from items is twice as strong, and turrets and helpers from items grow 8% per wave.
+- Items that grow with nearby enemies, waves or saved money now have a maximum. The Domino no longer triggers itself. Piercing from items hits each further enemy for half as much.
+- Late waves are slightly tougher, because your weapons now spread over more targets.
+- Elites and bosses have much more health: about 60 to 80% more for elites, 50% for the wave 20 boss and 75% for the final boss.
+- The end screen now also shows every player's stats.
+- Items now show directly what they are giving you right now, without pressing E.
+- Every stat has its own symbol. The symbol behind a weapon's damage shows which stat it scales with.
+- Far fewer Dizzy Vortexes on the space map: never more than 3 at once.
+- Unlocking takes longer: each full run opens at most 10 items, 2 weapons and 1 Bro. Finished goals wait in the compendium until it is their turn. Existing saves keep everything they had unlocked.
+- The shop favors matching items less strongly.
+- Every spot where an enemy is about to appear is now marked with a bold cross and a closing ring, drawn above crowds and effects. Elites are gold, bosses orange and larger. The warning lasts 1 second instead of 0.8, and enemies appear exactly on their mark.
+- Enemy projectiles are now easy to spot: bright pink with a dark rim, a white core and a trail, always drawn on top. Color, size and the opacity of your own projectiles can be changed in the graphics settings.
+- New stat: Explosion Radius, with four new items. Explosions no longer grow with Range or Area Size, and weapons show their real explosion radius.
+- Your weapons now spread out over different enemies instead of all attacking the same one. If there are fewer enemies than weapons, they share.
+
 ## 0.9.5 (December 29, 2026)
 - Fixed damage numbers being capped at 60,000 for the player who joined an online game. Large numbers are now shortened, for example 1.23M.
 - Risk upgrades now make the horde much stronger, and their downside is shown in its own red box.
