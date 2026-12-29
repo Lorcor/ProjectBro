@@ -1,5 +1,12 @@
 # ProjectBro Patch Notes
 
+## 0.9.7 (December 29, 2026)
+- Turrets now appear at random spots all over the map each wave and stay exactly there until it ends.
+- The shop now shows on each of your weapons how much damage it dealt in the last wave, including burning and bleeding.
+- Fewer items need you to stand still (6 instead of 16). Bonuses for standing or moving start at once, only count during a wave and are shown live below your health bar.
+- The Raid event now arrives as a tight horde with more enemies. Defeat all of them to get a crate.
+- Spots where an enemy is about to appear are now marked with a strong, glowing red ring on the ground, below the enemies. The crosses are gone.
+
 ## 0.9.6 (December 29, 2026)
 - Identical weapons now each count towards the weapon set bonus.
 - Item balance: about 30 weak items are better now, poison from items is twice as strong, and turrets and helpers from items grow 8% per wave.
