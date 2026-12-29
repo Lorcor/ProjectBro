@@ -28,13 +28,14 @@
 | Input Prompts 1.5A | Kenney | https://opengameart.org/content/input-prompts, https://kenney.nl/assets/input-prompts | CC0 | assets/prompts |
 | Lilita One | Juan Montoreano | https://fonts.google.com/specimen/Lilita+One | SIL OFL 1.1 | assets/fonts |
 | Waffen, Geschosse, Kleidung, Rucksack, Fäuste, Item-Icons, Geschütze, Helfer | selbst gebaut (Blender) | tools/weapon_art | eigen | assets/weapons, assets/wear, assets/items, assets/helpers |
+| Karten: Böden, Zäune, Umgebung, Planeten | selbst gebaut (Blender) | tools/map_art | eigen | assets/maps |
 
 ## Pflicht-Namensnennung (CC BY 3.0)
 Icons von Lorc, Delapouite, Seregacthtuf, Skoll, Priorblue, Sbed, Lucasms, Willdabeast, Quoting, Faithtoken, Darkzaitzev, Rihlsul, Badges, Cathelineau, Carl Olsen, Caro Asercion, Zeromancer, Various Artists, John Redman, Guard13007, https://game-icons.net, https://creativecommons.org/licenses/by/3.0/
 Änderungen (auch bei den Elite- und Bossbildern in assets/sprites/big_*.png): freigestellt, eingefärbt, mit Kontur versehen, zu Monstern zusammengesetzt.
 
 ## Bearbeitung
-Geladene Assets sind nur zugeschnitten, skaliert, gedreht, eingefärbt und zusammengesetzt. Für Waffen, Kleidung und Item-Icons gab es kein passendes Paket, sie sind mit Erlaubnis der Projektleitung in Blender gebaut (render.py, render_wear.py, render_items.py, Zuordnung mit build_index.py).
+Geladene Assets sind nur zugeschnitten, skaliert, gedreht, eingefärbt und zusammengesetzt. Für Waffen, Kleidung, Item-Icons und Karten gab es kein passendes Paket, sie sind mit Erlaubnis der Projektleitung in Blender gebaut (render.py, render_wear.py, render_items.py, Zuordnung mit build_index.py).
 Der Gegnerbogen entsteht mit tools/compose_monsters.py, die Bros mit tools/compose_sprites.py, die Daten mit tools/build_content.gd.
 
 Musik: teils nach OGG gewandelt, Stille am Anfang oder Ende abgeschnitten.

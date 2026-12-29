@@ -1,5 +1,12 @@
 # ProjectBro Patch Notes
 
+## 0.9.4 (December 29, 2026)
+- Bro selection: hovering a Bro picks it right away, and online you see live which Bro your partner is hovering.
+- Weapons only combine with one of the same level, and every weapon offer in the shop now shows its level.
+- Gooey enemies no longer get knocked back further than normal ones.
+- New hand-made maps: a backyard garden, a junkyard and a floating moon rock in space. Each has four different layouts, picked at random every run.
+- Controller and keyboard: moving left and right in the shop now stays on the offers instead of jumping to the goo button.
+
 ## 0.9.3 (December 29, 2026)
 - New stats: Crit Damage and Piercing, with 17 items that build on them. Shots now hit one enemy unless the weapon or an item gives piercing. Swinging weapons still hit everyone in reach, and their cards now say so.
 - Balancing: less money, especially in co-op, about half as many healing snacks, enemy damage matched to the new 20 starting health and higher in co-op. Dying melon bombs fire fewer shots and no longer all at once.
