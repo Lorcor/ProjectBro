@@ -1,5 +1,11 @@
 # ProjectBro Patch Notes
 
+## 0.9.8 (December 29, 2026)
+- Online co-op: returning projectiles such as pizza boxes now fly back to your Bro on both PCs, and big waves need about half the data.
+- Explosions no longer cover Bros and enemies.
+- Weapon levels are now rarities: Common, Uncommon, Rare, Legendary and the new Mythic. Two identical weapons of the same rarity combine into the next one, and Mythic weapons can only be made by combining.
+- The shop offers weapons directly in higher rarities. In combat, weapons glow in the color of their rarity. Weapon damage and prices were adjusted to match.
+
 ## 0.9.7 (December 29, 2026)
 - Turrets now appear at random spots all over the map each wave and stay exactly there until it ends.
 - The shop now shows on each of your weapons how much damage it dealt in the last wave, including burning and bleeding.
