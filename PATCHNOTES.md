@@ -1,5 +1,16 @@
 # ProjectBro Patch Notes
 
+## 0.9.5 (December 29, 2026)
+- Fixed damage numbers being capped at 60,000 for the player who joined an online game. Large numbers are now shortened, for example 1.23M.
+- Risk upgrades now make the horde much stronger, and their downside is shown in its own red box.
+- Horde strength is now split into enemy count, enemy health and enemy damage. It hits much harder and applies to all players.
+- Less money: steeper prices, discounts capped at 40%, interest and money from item effects capped per wave. In co-op, items that bring more money count for both players.
+- Items now have purchase limits based on how strong they are. Piercing and crit chance are weaker, and items that grow over time have a maximum.
+- The Bottle Cap Flicker fires 2 harder caps instead of 5, and the Screw Shotgun is weaker.
+- Fixed cut-off wings on Eight-Arm Anna, Vampire Vera and Beekeeper Bea in menus, and cut-off edges on several elites, bosses and dying enemies.
+- Fixed three icons that were just white discs.
+- Explosions and lightning no longer flood the screen with white when many go off at once.
+
 ## 0.9.4 (December 29, 2026)
 - Bro selection: hovering a Bro picks it right away, and online you see live which Bro your partner is hovering.
 - Weapons only combine with one of the same level, and every weapon offer in the shop now shows its level.
