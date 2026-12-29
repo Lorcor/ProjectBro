@@ -1,4 +1,4 @@
-version	0.9.8
+version	0.9.9
 launcher	4db9b4a95cb1784b8dcc616a05e35972737ed8fdcbbe11fdfb71ab8b24fb69e7	100864
 part	assets	dea639b824184c1deee45c9e27608792c09b441a15581cf4044a68fa0ef0d140	7680160
 file	assets	18765	.godot/imported/LilitaOne-Regular.ttf-3fc5417b202255ea31131e19ae8ead4f.fontdata
@@ -396,14 +396,14 @@ part	big-virtual-rush-9ad9	2062ec01af747d438b39d8e5d6bc80203a2651a0098086925f62c
 file	big-virtual-rush-9ad9	3622959	.godot/imported/virtual_rush.ogg-3e027340b20778baeafb5ec402cac166.oggvorbisstr
 part	big-weapons-11c1	977a450bd7c3890cf530aac8ab5d4f459c6ba94401109f3465ceca4043502595	805775
 file	big-weapons-11c1	806874	.godot/imported/weapons.png-0b89557438d9681eaa513a3cb13d46c1.ctex
-part	code	338eb633a202438aad4ab87ef85febf59bf449c20f6ac41eb7308e6db9220da4	842815
+part	code	127623c0a849a4fbabb5d55aef9acd1746aa6dedf5854f967b6af3e85221447f	846300
 file	code	47	.godot/extension_list.cfg
 file	code	22129	.godot/global_script_class_cache.cfg
 file	code	14346	.godot/uid_cache.bin
 file	code	564	addons/godotsteam/godotsteam.gdextension
 file	code	81	locale/texts.csv.import
-file	code	259662	locale/texts.de.translation
-file	code	252304	locale/texts.en.translation
+file	code	260350	locale/texts.de.translation
+file	code	252971	locale/texts.en.translation
 file	code	1594	project.binary
 file	code	97	scenes/main.tscn.remap
 file	code	99	scenes/player.tscn.remap
@@ -461,15 +461,15 @@ file	code	5100	scripts/core/settings.gdc
 file	code	43	scripts/core/sfx.gd.remap
 file	code	4261	scripts/core/sfx.gdc
 file	code	45	scripts/core/stats.gd.remap
-file	code	4811	scripts/core/stats.gdc
+file	code	4885	scripts/core/stats.gdc
 file	code	46	scripts/core/styles.gd.remap
-file	code	7626	scripts/core/styles.gdc
+file	code	7622	scripts/core/styles.gdc
 file	code	54	scripts/data/character_data.gd.remap
 file	code	810	scripts/data/character_data.gdc
 file	code	53	scripts/data/currency_data.gd.remap
 file	code	317	scripts/data/currency_data.gdc
 file	code	55	scripts/data/difficulty_data.gd.remap
-file	code	598	scripts/data/difficulty_data.gdc
+file	code	628	scripts/data/difficulty_data.gdc
 file	code	51	scripts/data/effect_data.gd.remap
 file	code	343	scripts/data/effect_data.gdc
 file	code	50	scripts/data/enemy_data.gd.remap
@@ -513,7 +513,7 @@ file	code	536	scripts/data/upgrade_data.gdc
 file	code	49	scripts/data/wave_data.gd.remap
 file	code	704	scripts/data/wave_data.gdc
 file	code	49	scripts/data/wave_plan.gd.remap
-file	code	10059	scripts/data/wave_plan.gdc
+file	code	10117	scripts/data/wave_plan.gdc
 file	code	51	scripts/data/weapon_data.gd.remap
 file	code	1997	scripts/data/weapon_data.gdc
 file	code	55	scripts/data/weapon_set_data.gd.remap
@@ -535,11 +535,11 @@ file	code	10411	scripts/enemies/enemy_renderer.gdc
 file	code	54	scripts/enemies/enemy_swarm.gd.remap
 file	code	17161	scripts/enemies/enemy_swarm.gdc
 file	code	39	scripts/main.gd.remap
-file	code	3309	scripts/main.gdc
+file	code	3530	scripts/main.gdc
 file	code	42	scripts/net/net.gd.remap
 file	code	5431	scripts/net/net.gdc
 file	code	47	scripts/net/net_feed.gd.remap
-file	code	11959	scripts/net/net_feed.gdc
+file	code	11971	scripts/net/net_feed.gdc
 file	code	45	scripts/net/net_fx.gd.remap
 file	code	2101	scripts/net/net_fx.gdc
 file	code	47	scripts/net/net_pack.gd.remap
@@ -547,15 +547,15 @@ file	code	3265	scripts/net/net_pack.gdc
 file	code	51	scripts/net/net_renderer.gd.remap
 file	code	518	scripts/net/net_renderer.gdc
 file	code	46	scripts/net/net_run.gd.remap
-file	code	4929	scripts/net/net_run.gdc
+file	code	5447	scripts/net/net_run.gdc
 file	code	47	scripts/net/net_text.gd.remap
 file	code	2342	scripts/net/net_text.gdc
 file	code	47	scripts/net/net_view.gd.remap
-file	code	23829	scripts/net/net_view.gdc
+file	code	23891	scripts/net/net_view.gdc
 file	code	49	scripts/net/steam_link.gd.remap
 file	code	4326	scripts/net/steam_link.gdc
 file	code	55	scripts/player/effect_engine.gd.remap
-file	code	14011	scripts/player/effect_engine.gdc
+file	code	14245	scripts/player/effect_engine.gdc
 file	code	52	scripts/player/health_bar.gd.remap
 file	code	2278	scripts/player/health_bar.gdc
 file	code	48	scripts/player/player.gd.remap
@@ -565,7 +565,7 @@ file	code	8673	scripts/player/player_gear.gdc
 file	code	54	scripts/player/player_input.gd.remap
 file	code	406	scripts/player/player_input.gdc
 file	code	54	scripts/player/player_state.gd.remap
-file	code	8623	scripts/player/player_state.gdc
+file	code	8705	scripts/player/player_state.gdc
 file	code	50	scripts/run/arena_event.gd.remap
 file	code	1534	scripts/run/arena_event.gdc
 file	code	49	scripts/run/arena_view.gd.remap
@@ -573,13 +573,13 @@ file	code	7181	scripts/run/arena_view.gdc
 file	code	49	scripts/run/atmosphere.gd.remap
 file	code	1698	scripts/run/atmosphere.gdc
 file	code	50	scripts/run/event_kinds.gd.remap
-file	code	17723	scripts/run/event_kinds.gdc
+file	code	17696	scripts/run/event_kinds.gdc
 file	code	45	scripts/run/events.gd.remap
 file	code	4663	scripts/run/events.gdc
 file	code	46	scripts/run/goo_dip.gd.remap
 file	code	4969	scripts/run/goo_dip.gdc
 file	code	48	scripts/run/goo_horde.gd.remap
-file	code	3737	scripts/run/goo_horde.gdc
+file	code	3808	scripts/run/goo_horde.gdc
 file	code	48	scripts/run/goo_slime.gd.remap
 file	code	2090	scripts/run/goo_slime.gdc
 file	code	51	scripts/run/ground_marks.gd.remap
@@ -593,7 +593,7 @@ file	code	5807	scripts/run/orders.gdc
 file	code	49	scripts/run/path_guess.gd.remap
 file	code	1542	scripts/run/path_guess.gdc
 file	code	42	scripts/run/run.gd.remap
-file	code	20879	scripts/run/run.gdc
+file	code	21176	scripts/run/run.gdc
 file	code	50	scripts/run/run_tracker.gd.remap
 file	code	3689	scripts/run/run_tracker.gdc
 file	code	47	scripts/run/sky_view.gd.remap
@@ -615,7 +615,7 @@ file	code	3957	scripts/ui/chest_screen.gdc
 file	code	48	scripts/ui/compendium.gd.remap
 file	code	8620	scripts/ui/compendium.gdc
 file	code	49	scripts/ui/coop_screen.gd.remap
-file	code	9950	scripts/ui/coop_screen.gdc
+file	code	10445	scripts/ui/coop_screen.gdc
 file	code	49	scripts/ui/dev_overlay.gd.remap
 file	code	1084	scripts/ui/dev_overlay.gdc
 file	code	46	scripts/ui/dev_tool.gd.remap
@@ -623,7 +623,7 @@ file	code	15849	scripts/ui/dev_tool.gdc
 file	code	52	scripts/ui/difficulty_row.gd.remap
 file	code	1859	scripts/ui/difficulty_row.gdc
 file	code	48	scripts/ui/end_screen.gd.remap
-file	code	6040	scripts/ui/end_screen.gdc
+file	code	6504	scripts/ui/end_screen.gdc
 file	code	48	scripts/ui/gear_panel.gd.remap
 file	code	3968	scripts/ui/gear_panel.gdc
 file	code	45	scripts/ui/goo_bar.gd.remap
@@ -637,7 +637,7 @@ file	code	2723	scripts/ui/goo_reminder.gdc
 file	code	48	scripts/ui/goo_screen.gd.remap
 file	code	2606	scripts/ui/goo_screen.gdc
 file	code	43	scripts/ui/hints.gd.remap
-file	code	8245	scripts/ui/hints.gdc
+file	code	8353	scripts/ui/hints.gdc
 file	code	41	scripts/ui/hud.gd.remap
 file	code	5199	scripts/ui/hud.gdc
 file	code	50	scripts/ui/hurt_overlay.gd.remap
@@ -645,7 +645,7 @@ file	code	2283	scripts/ui/hurt_overlay.gdc
 file	code	47	scripts/ui/kind_mark.gd.remap
 file	code	1155	scripts/ui/kind_mark.gdc
 file	code	53	scripts/ui/level_up_screen.gd.remap
-file	code	6032	scripts/ui/level_up_screen.gdc
+file	code	6031	scripts/ui/level_up_screen.gdc
 file	code	47	scripts/ui/lobby_bar.gd.remap
 file	code	2385	scripts/ui/lobby_bar.gdc
 file	code	47	scripts/ui/main_menu.gd.remap
@@ -655,9 +655,9 @@ file	code	7041	scripts/ui/menu_focus.gdc
 file	code	51	scripts/ui/online_screen.gd.remap
 file	code	4489	scripts/ui/online_screen.gdc
 file	code	48	scripts/ui/own_detail.gd.remap
-file	code	7861	scripts/ui/own_detail.gdc
+file	code	7858	scripts/ui/own_detail.gdc
 file	code	50	scripts/ui/pause_screen.gd.remap
-file	code	5336	scripts/ui/pause_screen.gdc
+file	code	5683	scripts/ui/pause_screen.gdc
 file	code	48	scripts/ui/pick_marks.gd.remap
 file	code	1740	scripts/ui/pick_marks.gdc
 file	code	50	scripts/ui/player_panel.gd.remap
@@ -671,11 +671,11 @@ file	code	8833	scripts/ui/select_screen.gdc
 file	code	53	scripts/ui/settings_screen.gd.remap
 file	code	12948	scripts/ui/settings_screen.gdc
 file	code	49	scripts/ui/shop_screen.gd.remap
-file	code	24785	scripts/ui/shop_screen.gdc
+file	code	24771	scripts/ui/shop_screen.gdc
 file	code	50	scripts/ui/stat_sources.gd.remap
 file	code	4479	scripts/ui/stat_sources.gdc
 file	code	44	scripts/ui/ui_kit.gd.remap
-file	code	31284	scripts/ui/ui_kit.gdc
+file	code	31613	scripts/ui/ui_kit.gdc
 file	code	51	scripts/ui/unlock_toasts.gd.remap
 file	code	1795	scripts/ui/unlock_toasts.gdc
 file	code	46	scripts/ui/wave_bar.gd.remap
@@ -694,7 +694,7 @@ file	code	224	shaders/flat_color.gdshader
 file	code	1243	shaders/goo_coat.gdshader
 file	code	502	shaders/ground_marks.gdshader
 file	code	788	shaders/screen_edge.gdshader
-part	content	4512cebf5c2c18c4d52a137496b466db3f0aba3bb18c50cebde6d9a04cccb598	993823
+part	content	6619fd300d6c4eac0e5c4a056dd45011470ff85d903836436db578b81147357c	993873
 file	content	928	.godot/exported/133200997/export-0068c354416a7c19ea54ca501efc5b9f-kabelbinder.res
 file	content	982	.godot/exported/133200997/export-00c35103f4e7db7cbc6727ed23c5b4c5-eisenfaust.res
 file	content	809	.godot/exported/133200997/export-00e695d5616c2d420212bd6ee32341c0-kill_grill_pizza_pate.res
@@ -1054,7 +1054,7 @@ file	content	859	.godot/exported/133200997/export-609c892db96b2cab1c6840da5c5f7a
 file	content	675	.godot/exported/133200997/export-609ff4fab9adc07b86035dc7107b7f02-77_all_weltraumgeist.res
 file	content	969	.godot/exported/133200997/export-60d45e97fa4d75bb1d3a656685fbd262-kuehltasche.res
 file	content	687	.godot/exported/133200997/export-6139083015e7cb57175b1aa029bac56b-kill_all_teilschleim.res
-file	content	928	.godot/exported/133200997/export-615b76a65dac8e58bccc1d53c06f9a4f-sparschwein.res
+file	content	930	.godot/exported/133200997/export-615b76a65dac8e58bccc1d53c06f9a4f-sparschwein.res
 file	content	686	.godot/exported/133200997/export-61f15ea572f333aca087d2ab62cd4b4f-pechstraehne.res
 file	content	647	.godot/exported/133200997/export-620c48bd60419f0d96de961350584dd0-funkgeraet.res
 file	content	813	.godot/exported/133200997/export-622db0ac011a74dbeb3e698fc967fab3-bocciakugel.res
@@ -1155,7 +1155,7 @@ file	content	907	.godot/exported/133200997/export-76c4581491eccf2ddf4b2193998b01
 file	content	891	.godot/exported/133200997/export-76d14491d5feaae560bc9b32f53437f2-lieferdrohne.res
 file	content	1141	.godot/exported/133200997/export-76d908094c0803e8ce3f5d91c47c5f2c-susi.res
 file	content	2723	.godot/exported/133200997/export-76e4e51d2b4b1371f267d1f5f8595d98-grill.res
-file	content	707	.godot/exported/133200997/export-777de6301820f6b21a342b19d2ce3950-stufe_5.res
+file	content	739	.godot/exported/133200997/export-777de6301820f6b21a342b19d2ce3950-stufe_5.res
 file	content	694	.godot/exported/133200997/export-77aae72eea73029b41e5ad14165b79fe-kill_schrott_rammroller.res
 file	content	699	.godot/exported/133200997/export-77b099f3aa83154df4accd1fc2b16784-lupe.res
 file	content	1036	.godot/exported/133200997/export-783cc176198dadfceeb5022e43ada8df-doppelter_boden.res
@@ -1170,7 +1170,7 @@ file	content	675	.godot/exported/133200997/export-79c19bf8071d9872417e61d1f81628
 file	content	546	.godot/exported/133200997/export-7a8368b869657788f79946b10dcc6bab-trotz.res
 file	content	697	.godot/exported/133200997/export-7a854e3d4f58a2d4a57931427fd49f98-kill_grill_chili_flitzer.res
 file	content	928	.godot/exported/133200997/export-7aaafee0c090a21b0eac707417120270-brausepulver.res
-file	content	725	.godot/exported/133200997/export-7ad1be9b3dc5370c67f9a86676734784-stufe_4.res
+file	content	757	.godot/exported/133200997/export-7ad1be9b3dc5370c67f9a86676734784-stufe_4.res
 file	content	1485	.godot/exported/133200997/export-7b060f08bc20cc62e362a99a1a3561c1-piet.res
 file	content	842	.godot/exported/133200997/export-7b1052bd4340dd4d1e698df8546437f6-spareribs_bumerang.res
 file	content	785	.godot/exported/133200997/export-7b23abd8a037867a8dfc82855490710d-bro_wins_kai.res
@@ -1390,7 +1390,7 @@ file	content	963	.godot/exported/133200997/export-aba3d54c665f430f680e9c53e0252a
 file	content	939	.godot/exported/133200997/export-abc5ca8eeddf43847d747f97e0b42176-notfallkeks.res
 file	content	886	.godot/exported/133200997/export-abd5412a374fe387aec060ba9c705724-feuerwalzen.res
 file	content	703	.godot/exported/133200997/export-aca9f9b2373becb17b5182315a8e1ec4-papierflieger.res
-file	content	675	.godot/exported/133200997/export-acfd7694f030444fc41962b3146a4b02-stufe_2.res
+file	content	707	.godot/exported/133200997/export-acfd7694f030444fc41962b3146a4b02-stufe_2.res
 file	content	1005	.godot/exported/133200997/export-adc78bf1e3a64f0ad22f783efcbac310-foerderband.res
 file	content	798	.godot/exported/133200997/export-ae040fdfc7134c2b276d0793a732f5ec-bro_wins_susi.res
 file	content	1626	.godot/exported/133200997/export-ae38a00b7e743a966c5996536af2eb99-gabi.res
@@ -1572,7 +1572,7 @@ file	content	581	.godot/exported/133200997/export-d8316f2534053a8ef5229b7814e739
 file	content	839	.godot/exported/133200997/export-d8725b8455b12eff2397c732f1788ef1-win_level_all.res
 file	content	985	.godot/exported/133200997/export-d8d59728fb450d5d080235badb164620-flaechenbrand.res
 file	content	805	.godot/exported/133200997/export-d8eda33d2f845d0520a544962b213902-bro_wins_mike.res
-file	content	690	.godot/exported/133200997/export-d98b51db0636d6c245a47ebddb3e9169-stufe_3.res
+file	content	722	.godot/exported/133200997/export-d98b51db0636d6c245a47ebddb3e9169-stufe_3.res
 file	content	684	.godot/exported/133200997/export-d9a461b0bdfeebbef8fc74032d5c561d-53_schrott_kleckereimer.res
 file	content	700	.godot/exported/133200997/export-d9fb324af1f3914f99c62b4083a3e742-sternzeichen.res
 file	content	925	.godot/exported/133200997/export-dadb0898d45969103887267a6097e180-medaille.res

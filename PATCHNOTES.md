@@ -1,5 +1,13 @@
 # ProjectBro Patch Notes
 
+## 0.9.9 (December 29, 2026)
+- Risk cards at level-up have 50% harsher drawbacks, and the money card gives slightly less money.
+- Co-op stays together after a run: online you both return to the lobby, locally you go straight back to choosing Bros. Ending a run no longer disconnects you, and the pause menu has its own button to leave co-op.
+- Shop weapon cards no longer repeat the damage type, the icon next to the damage shows it. All stats now share one text color, and every stat icon has its own color.
+- Late waves are harder on levels 2 to 5: enemy damage rises up to 20, 40, 60 and 80% more by the final waves.
+- Less money late in a run: gooey enemies and the double loot event no longer pay many times over, the drop chance keeps falling after wave 11, and higher levels no longer earn more just because more enemies come.
+- The Piggy Bank is now unique and pays 25% of your saved money at the end of every wave, with no limit. The item shows what it has earned.
+
 ## 0.9.8 (December 29, 2026)
 - Online co-op: returning projectiles such as pizza boxes now fly back to your Bro on both PCs, and big waves need about half the data.
 - Explosions no longer cover Bros and enemies.
