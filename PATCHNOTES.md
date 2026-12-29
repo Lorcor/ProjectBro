@@ -1,5 +1,14 @@
 # ProjectBro Patch Notes
 
+## 0.9.2 (December 29, 2026)
+- Goo on items is now shown in white.
+- The shop reminds you if you leave without dipping anything in goo. You can turn the reminder off for good, and back on in the settings.
+- Choosing a Bro in co-op: your partner's pick now has its own colored frame, locally and online. The online lobby fits on the screen again, and drawbacks of Bros are shown in red.
+- Hover vague texts like "nearby enemies" to see the real radius on a small picture.
+- Weapon and item cards now look clearly different. Item group tags no longer show a count.
+- Hover a stat and press E (L1 / LB) to see where it comes from.
+- Online co-op: you only hear your own hits, kills and damage, no longer your partner's. Attacks, bosses, elites and events are still heard by both.
+
 ## 0.9.1 (December 29, 2026)
 - Four weaker Bros start stronger.
 - Snack containers no longer burst when you walk into them. They now have health and take a few hits: stand close and your weapons smash them open.
