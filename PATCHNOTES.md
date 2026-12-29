@@ -1,0 +1,126 @@
+# ProjectBro Patch Notes
+
+## 0.9.0 (December 29, 2026)
+- Rebalanced from the ground up: more enemies that fall after a few hits, stronger weapons, and running away no longer gets you through. Later difficulty levels, bosses, weaker Bros and many weak items were adjusted too.
+- Levels come faster early on. Prices, rerolls and rarities follow a new curve, so money still matters late in a run. Selling a weapon returns a quarter of its price.
+- Snacks heal you during waves: enemies drop them, and containers on the map hold more. 16 new items build around them.
+- Tidier weapon and item windows: key stats first, details on hover. Stats use a few calm colors: attack, defense and everything else. Your Bro's portrait next to your items explains what they do.
+- Goo: changed values show the old number crossed out and the new one next to it.
+- Every Bro now finds at least three kinds of items more often, matched to their play style. Items that only lasted until the next wave are now permanent.
+- Health bar above your Bro. Turn it on or off and change its size, thickness and transparency in the settings.
+- The pause menu now shows your stats, weapons and items, for both players in co-op.
+- Shop: the "Next Wave" button and all items stay on screen, even before waves with two elites. Five or more offers now fit without a scroll bar.
+- Items that deal damage, turrets and helpers now show how much damage they have done. Turrets and helpers also grow with your Damage stat, and helpers hunt enemies across the whole map.
+- Some strong items now have a purchase limit, shown on the item.
+- Fire and oil puddles are now left behind by enemies instead of lying around the map. Enemies are smaller. They show up where you are heading and cut you off, so running in circles no longer works as well.
+- Goo enemies behave differently: they leap, get knocked back further and leave slime that slows Bros and infects clean enemies.
+- The yellow selection frame only appears when you use the keyboard arrows or a controller in menus.
+- No more spare weapon: once all slots are full, you can only buy weapons that combine with one of yours right away.
+- Shop: at least one weapon is offered as long as you have free weapon slots.
+- Seven new turret weapons replace seven old weapons: they set up turrets that fight for you.
+- Invincibility after a hit is shorter: 0.2 to 0.4 seconds, depending on how much of your health it cost.
+- "Attack Speed" is now the name everywhere, and weapons say "Scales with" for the stat that makes them stronger.
+- Hands no longer circle around your Bro. Each keeps its place, and melee weapons strike straight at the enemy and come back.
+- Eight new items give you more XP.
+- Local co-op on one keyboard: one player uses WASD, the other the arrow keys, in the shop and menus too.
+- Shop prices show the number and the symbol of the currency instead of its name.
+- Settings are now sorted into Audio, Graphics, Gameplay and Controls.
+
+## 0.8.6 (December 29, 2026)
+- Shop: clicking one of your weapons or items now opens its description. Nothing is sold or sent by a single click any more.
+- Selling and combining weapons, and sending items to your partner, are now buttons inside that description.
+- Weapons that can be combined have a golden frame and a plus sign.
+- Escape or B closes the description. Goo mutations can now be reliably selected with a controller.
+- New electronic soundtrack: harder tracks on the maps and bosses, relaxed music in the shop. Removed "Fast Cheerful Punk Rock" and most of the old rock tracks.
+
+## 0.8.5 (December 29, 2026)
+- ProjectBro is now a real Windows program: start it with `ProjectBro.exe`. Godot and Git are no longer needed.
+- The game updates itself on every start and downloads only the parts that changed. Without an internet connection it starts with the installed version.
+- New program icon.
+
+## 0.8.4 (December 29, 2026)
+- Fixed a short stutter when a Bro with many turrets moves on.
+
+## 0.8.3 (December 29, 2026)
+- Weapons rebalanced: weapons that hit many enemies at once gain less from damage stats, single-target weapons gain more.
+- Combined weapons (levels 2 to 4) now gain more from damage stats.
+- Late waves are fuller and faster.
+- Co-op is easier than in 0.8.2: fewer enemies, less health and damage for them, and more money for each player.
+
+## 0.8.2 (December 29, 2026)
+- Fixed stutters caused by large numbers of helpers.
+- Turrets and helpers now stand apart from each other and are drawn above enemies.
+- Newly spawned enemies can be targeted right away.
+- The shop no longer highlights slots that cannot be selected.
+- Online co-op: target arrows and homing work correctly for the guest again.
+
+## 0.8.1 (December 29, 2026)
+- 27 Bros in total, including the new Bienen-Bea, Glibber-Gabi and Putz-Paul. Every Bro now has favorite item groups that show up more often in the shop.
+- 96 enemies: 25 regular types, 5 elites and 2 bosses per map, with new abilities and new boss attacks.
+- 24 events, mixed randomly each run, with harsher ones on difficulty 4 and 5.
+- 152 items reworked.
+
+## 0.8.0 (December 28, 2026)
+- Shop: mostly items instead of weapons, and better rarities appear later.
+- Combine weapons: two of the same level become one of the next level, up to level 4.
+- Money left on the ground carries over to the next wave and counts double there.
+- New builds based on turrets and helpers, plus Goo items.
+- New artwork for all items. Clothing and backpacks sit properly on the Bros.
+- Punchier combat: new death animations, clearer damage feedback, shadows and 60 new sounds.
+- Soundtrack with 13 new tracks. The current song is shown at the bottom left.
+- Goo dipping shows a before and after preview.
+- Every stat is explained in the game.
+- Big bosses appear in waves 20 and 25. Enemies get faster every wave, so running away is harder.
+- Only melee weapons move towards the nearest enemy.
+- The end screen lists all your items.
+- Performance options in the settings.
+- Each level now grants +1 max HP right away, on top of the stat you pick.
+- Co-op is harder: more and tougher enemies, shared money.
+
+## 0.7.2 (December 28, 2026)
+- You can push your way through regular enemies.
+
+## 0.7.1 (December 28, 2026)
+- No chests in wave 1.
+
+## 0.7.0 (December 28, 2026)
+- The map starts small and grows with the waves.
+- New main menu and a wiki inside the compendium.
+- Difficulty levels unlock one after another. Weapons and items are much easier to unlock.
+- Each map has its own currency.
+- Weapon set bonuses stack, and every weapon shows its damage type.
+- Chests are now rewards only. Events happen every 2 to 3 waves.
+- Bros and enemies are faster.
+- The game tells you what killed you.
+
+## 0.6.0 (December 28, 2026)
+- 57 enemies including elites and bosses, 25 waves and an endless mode.
+- 12 events, with a wave bar that shows what is coming.
+- Goo: dip an item or weapon to make it stronger, but enemies get gooey too. Includes 12 mutations.
+- Chests open after the wave (pick 1 of 3). In co-op you can send items to each other.
+
+## 0.5.0 (December 28, 2026)
+- Online co-op over the local network and Steam. Steam has not been tested with two real accounts yet.
+- All weapons float on a ring around the Bro.
+- Higher difficulty levels are harder.
+
+## 0.4.0 (December 28, 2026)
+- Local co-op for two players.
+- 5 difficulty levels, unlockable content and a compendium.
+- Choose a starting weapon and starting item for each Bro.
+
+## 0.3.0 (December 28, 2026)
+- Settings menu for sound, video, language and key bindings.
+- Xbox and PlayStation controller support.
+
+## 0.2.1 (December 28, 2026)
+- New artwork for 60 weapons, held in the Bro's hands. Items are visible on the Bro.
+
+## 0.2.0 (December 28, 2026)
+- Shop after every wave, weapon sets, unique items and chests.
+- Level-ups with stats, and retrying a wave after dying.
+- Fire, oil and sound effects.
+- English and German.
+
+## 0.1.0 (December 28, 2026)
+- First playable version: 3 maps, 18 Bros, 60 weapons and 373 items.
