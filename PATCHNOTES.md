@@ -1,5 +1,23 @@
 # ProjectBro Patch Notes
 
+## 0.9.3 (December 29, 2026)
+- New stats: Crit Damage and Piercing, with 17 items that build on them. Shots now hit one enemy unless the weapon or an item gives piercing. Swinging weapons still hit everyone in reach, and their cards now say so.
+- Balancing: less money, especially in co-op, about half as many healing snacks, enemy damage matched to the new 20 starting health and higher in co-op. Dying melon bombs fire fewer shots and no longer all at once.
+- All preferred item types on a Bro's card now have the same outline.
+- Damage and kill meter per player for the current wave, shown during waves and in the shop. Can be hidden during waves under Settings, Gameplay.
+- Lifesteal and healing from kills are now limited per second, so standing in a crowd no longer keeps you alive forever.
+- Ice and lightning weapons now scale with Heat Damage, as do lightning and poison from items.
+- Item stacks show their total in brackets, and growing items show what they gave you so far. Stat breakdowns list every source. Radius pictures now open with E (L1 / LB).
+- Many more items now have drawbacks, and in return their bonuses are bigger.
+- All Bros start with 20 health and gain less health per level.
+- Shop: every Bro sees every kind of item. Your Bro's favorites, and the weapons and items you already own, show up more often. Weapons keep appearing even when all six slots are full. Rerolls get expensive faster.
+- The wiki pages for tasks and events now explain the difference, the rewards and what happens if you fail. Fixed wrong event icons.
+- Every wave now has its own main enemy type and its own mix. New enemies take center stage in their first wave, and the same two basic enemies no longer fill every wave.
+- Online co-op: the shop stays open after "Done", and you can take your readiness back until both are ready.
+- Turrets reworked: they turn towards their target, stand side by side and scale with Tech Damage. Eight turret weapons now also give you a weapon to fight with in your hand.
+- Attack Speed no longer affects turrets. New items make them, or your helpers, faster instead. Four new items.
+- Fixed: turrets were sometimes missing at the start of a wave.
+
 ## 0.9.2 (December 29, 2026)
 - Goo on items is now shown in white.
 - The shop reminds you if you leave without dipping anything in goo. You can turn the reminder off for good, and back on in the settings.
