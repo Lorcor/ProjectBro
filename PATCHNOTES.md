@@ -1,5 +1,26 @@
 # ProjectBro Patch Notes
 
+## 0.9.18 (December 30, 2026)
+- Regular crates on the field are a bit smaller.
+- Bottles, scrap metal and comet ice have new icons that match the other icons, and valuable pieces are golden. The Bottle Rain banner now shows the currency of the map.
+- Fire puddles on the Grill Party map have a new look with real flames. The glowing edge now shows exactly where you catch fire, and it is visible at full size before the fire starts to burn.
+- Sticky Bomb needs only 2 enemies nearby, hurts you much less and shows you what to do. Blackout is much darker.
+- Removed the "Scales with" line from the weapon window. The stats are already shown behind the damage.
+- Enemy projectiles are 20% smaller, and so is their hitbox.
+- Debug menu: the all items button moved from the pause menu to F1 > Items, and items are now sorted into categories.
+- Goo now has to be unlocked: win a run on every map to get Goo, the Goo items, Gooey Gabby and Clean-Up Paul, even if you had them before.
+- Items can be dipped 2 times instead of 4, and each dip makes both bonuses and drawbacks 25% stronger. A weapon set gets its special effect once a single weapon of the set has been dipped 4 times. The Goo reminder names the cheapest piece you can afford.
+- Online co-op: you now only see your own HP, money, damage and damage numbers. A message tells you when your partner is down. Local co-op still shows both players.
+- Events: Shadow Run shadows now chase you. Raids are bigger and hit from both sides. Risk Altar, Surrounded and Overtime bring many more enemies. You cannot die inside the First Aid circle. Cage Fight has a 25 second timer. Bottle Rain drops far more bottles. Party Crasher is easy to spot. The Miniboss event is gone.
+- New ground for Rolling Fire and The Floor is Lava, and a new Laser Carousel. Doomsday is as dark as Blackout.
+- Insane: enemy projectiles deal only half damage in wave 1 and reach full strength in wave 11.
+- Weaker weapons catch up: Grill Tongs, Pipe Wrench, Satellite, Car Battery and Darts deal about 20 to 30% more damage, Blaster, Nail Gun and Slingshot about 12 to 15% more. Hot Cheese and Glowing Coal deal about 15% less.
+- The Car Battery's lightning jumps to one more enemy.
+- Turrets and helpers gain more damage with every wave: 12% instead of 8%.
+- Weaker Bros are stronger: Toni, Bea, Zoe, Anna, Dora, Vera and Rudi. The strongest Bros are a bit weaker: Ida, Kai, Dieter, Piet and Bruno. Enno hits harder. This is based on 536 automatic test runs with every Bro, starting weapon and starting item.
+- Four new tasks: bring the package to the goal, defeat enemies in the circle, run the circles, do not get hit.
+- Online co-op: projectiles and enemies no longer flicker for the guest when the connection loses data.
+
 ## 0.9.17 (December 30, 2026)
 - Dip in Goo in every shop for money: every item and weapon up to 4 times. Each dip makes an item's bonuses 25% stronger or a weapon's base damage 15% higher, and costs more each time. Dip weapons of one set 4 times in total and the whole set gets its own special effect.
 - Insane: every wave now brings an event, with five new ones, and called hordes consist of enemies from the current wave. Rolling Fire has a new look.
