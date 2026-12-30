@@ -1,5 +1,8 @@
 # ProjectBro Patch Notes
 
+## 0.9.12 (December 30, 2026)
+- Fixed: the game crashed right after launch since 0.9.10.
+
 ## 0.9.11 (December 30, 2026)
 - A green plus with the amount appears next to your Bro when health regeneration heals you, also in co-op. You can turn it off under Settings, Gameplay.
 - When an event starts, a large banner shows its name and what it does, and the edge of the screen glows in its color. The running event is shown larger at the top.
