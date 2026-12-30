@@ -1,5 +1,8 @@
 # ProjectBro Patch Notes
 
+## 0.9.19 (December 31, 2026)
+- Fixed short freezes in the first wave on the first launch. The game now prepares all effects while it starts, so the very first launch can take a few seconds longer.
+
 ## 0.9.18 (December 30, 2026)
 - Regular crates on the field are a bit smaller.
 - Bottles, scrap metal and comet ice have new icons that match the other icons, and valuable pieces are golden. The Bottle Rain banner now shows the currency of the map.
