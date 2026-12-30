@@ -1,5 +1,18 @@
 # ProjectBro Patch Notes
 
+## 0.9.13 (December 30, 2026)
+- Items give much smaller bonuses: damage and attack speed roughly halved, most other stats 25 to 45% lower. Drawbacks are a little milder as well. High stats now need a build that focuses on one or two of them.
+- Items that grow with something else ("Per 2 Armor: ...") have lower limits and are now unique, so each limit really is the maximum.
+- Bros that grow with their stats now have a limit too, for example +30% damage for the cactus Bro. The mission Bro gains 5% instead of 8% damage per mission.
+- The live row of active bonuses below the damage and kills line is gone.
+- Goo is now for weapons only. At the goo barrel you pick 1 of 3 random effects for a weapon (eight in total: Popper, Glue, Ricochet, Devourer, Slurper, Glutton, Goo Buddy, Tidal Wave). Dipping the same weapon again raises its effect, up to level 3. The flat bonuses for dipped items and weapons are gone.
+- The goo barrel now comes only after every 3rd wave. Gooey enemies are rarer (at most 12%), but bigger and with three times the health. Goo puddles no longer infect other enemies.
+- 121 unlock goals are now tasks for builds and Bros, for example carrying 6 weapons of one set, several items of one playstyle, or reaching a wave with only one weapon type. Everything you already unlocked stays unlocked.
+- Enemies hit harder in every wave, more so later on. On Insane they deal about 30% more damage in wave 10 and about 40% more in wave 20 than in 0.9.11, on Normal 5 to 18% more.
+- Rare level-up cards give less, epic and legendary ones 30 to 40% less. Mutations have smaller bonuses.
+- Enemies drop about 10% less money.
+- Enemies have 10 to 17% less HP to balance their higher damage.
+
 ## 0.9.12 (December 30, 2026)
 - Fixed: the game crashed right after launch since 0.9.10.
 
