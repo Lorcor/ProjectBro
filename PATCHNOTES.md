@@ -1,5 +1,11 @@
 # ProjectBro Patch Notes
 
+## 0.9.11 (December 30, 2026)
+- A green plus with the amount appears next to your Bro when health regeneration heals you, also in co-op. You can turn it off under Settings, Gameplay.
+- When an event starts, a large banner shows its name and what it does, and the edge of the screen glows in its color. The running event is shown larger at the top.
+- You can end a run from the pause menu and still get the results screen. The results screen now shows how long the run took.
+- Armor now shows how much less damage you take, e.g. 31 (−67%). HP Regen is shown per second in your stats. Items with a cap show what they really give you, with the uncapped value in brackets.
+
 ## 0.9.10 (December 30, 2026)
 - Keywords such as Soak, Dipped Item, Mutation or Shield are now underlined in descriptions. Hover over them to see what they mean. Weapon sets have square tags with blades, item playstyles have round tags.
 - New main menu: three animated backgrounds, one for each map, new logo, one consistent button style, smooth transitions.
