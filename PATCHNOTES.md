@@ -1,5 +1,19 @@
 # ProjectBro Patch Notes
 
+## 0.9.17 (December 30, 2026)
+- Dip in Goo in every shop for money: every item and weapon up to 4 times. Each dip makes an item's bonuses 25% stronger or a weapon's base damage 15% higher, and costs more each time. Dip weapons of one set 4 times in total and the whole set gets its own special effect.
+- Insane: every wave now brings an event, with five new ones, and called hordes consist of enemies from the current wave. Rolling Fire has a new look.
+- New beam attacks that predict where you are running: the Mustard Caterpillar drops a beam across your path, the Canister Vulture sweeps four beams after you, and the Frost Cube traps you between two beams before firing a third. The Spy Satellite now also aims ahead.
+- 45 weapons now scale with two stats, such as HP, HP Regen, Life Steal, Armor, Dodge, Move Speed, Luck or a second damage type. Each weapon shows both stats and how much damage one point adds.
+- The Bread Knife now has its own 6% Life Steal Chance, and Anna can pick it as a starting weapon.
+- Weapon effects have a new drawn look that matches the Bros and enemies: blades leave a sweeping arc, stabs a flash, shots a short trail, flamethrowers real flames, and lightning, lasers, explosions, ice and gravity each look different. Explosions stay on the ground, below the enemies, so fights remain readable.
+- The big bosses in waves 20 and 25 now drop a special boss crate with a guaranteed Legendary item. In co-op, each player gets one.
+- Unlock goals now belong to a map: some Bros, weapons and items can only be unlocked on that map, and the goal tells you which one. Everything you already unlocked stays unlocked.
+- Three player profiles, each with its own unlocks and saved runs. Your current progress is profile 1. Switch in Settings, Gameplay, from the main menu. New players pick a profile on first launch.
+- The shop is more random: it steers less toward your Bro and your gear, and it also offers items you cannot use yet. Rerolling pays off more.
+- More purchases per shop, but each item gives a bit less: damage, attack speed and damage type bonuses about 25% lower, most others about 13% lower. Small bonuses of 1 or 2 stay as they are.
+- Insane: projectiles of normal enemies deal about 15% less damage in wave 17 than before, but touching enemies and their ground attacks hurts 30% more there, and this keeps growing until wave 25. Attacks of elites and bosses deal another 20% less, since single hits took away most of your HP.
+
 ## 0.9.16 (December 30, 2026)
 - Risk cards at level-up add far fewer extra enemies, since more enemies also helped you. Instead, the attack speed card makes enemies tougher, and the money card makes them tougher and hit harder.
 - Hot Cheese, Glowing Coal and Chili Sauce gain less from Heat Damage, because their burning ground was far stronger against hordes than any other weapon.
