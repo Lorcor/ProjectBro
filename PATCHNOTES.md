@@ -1,5 +1,9 @@
 # ProjectBro Patch Notes
 
+## 0.9.14 (December 30, 2026)
+- 20 enemies got their own moves: burgers stomp, donuts come flying back, traffic lights all rush on green, robots fold shut, UFOs drop bombs, green aliens surround you, and more. Every attack is announced before it hits.
+- Items, pets and turrets now show their damage with the stats they scale with, e.g. Damage 20, 50% Tech, 70% Melee. Weapons show their scaling percentage too. Capped items show the uncapped value in plain brackets.
+
 ## 0.9.13 (December 30, 2026)
 - Items give much smaller bonuses: damage and attack speed roughly halved, most other stats 25 to 45% lower. Drawbacks are a little milder as well. High stats now need a build that focuses on one or two of them.
 - Items that grow with something else ("Per 2 Armor: ...") have lower limits and are now unique, so each limit really is the maximum.
