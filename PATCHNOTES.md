@@ -1,5 +1,16 @@
 # ProjectBro Patch Notes
 
+## 0.9.16 (December 30, 2026)
+- Risk cards at level-up add far fewer extra enemies, since more enemies also helped you. Instead, the attack speed card makes enemies tougher, and the money card makes them tougher and hit harder.
+- Hot Cheese, Glowing Coal and Chili Sauce gain less from Heat Damage, because their burning ground was far stronger against hordes than any other weapon.
+- Insane: normal enemies deal 40% more damage in wave 6, fading out until wave 17, so the waves get harder more evenly; attacks of elites and bosses 30% less. The other difficulties will follow once Insane feels right.
+- Fire Lighter deals less damage and gains less from Heat Damage, about 30% less in total.
+- Shop prices rise much slower: about 25% cheaper after wave 8, 40% after wave 14 and half as expensive at the end. On Insane, enemies also leave more money, more than twice as much from wave 11 on.
+- A new shop always tries to include at least one offer you can afford.
+- About 180 more items now have a drawback that fits them: every Legendary, almost every Rare and Uncommon and about half of the Common items. Their bonuses stay the same, except for three items whose cards were too long.
+- Picking up a crate during a wave heals you like a snack, and items that improve snacks work on it too. In co-op it heals whoever picks it up.
+- New look for reward crates, one for each map.
+
 ## 0.9.15 (December 30, 2026)
 - For now, only Insane can be selected and it is unlocked for everyone, while we tune the balance there. Saved runs on other difficulties can still be finished.
 - Bros are now listed in the order you unlock them, everywhere from the selection screen to the compendium.
