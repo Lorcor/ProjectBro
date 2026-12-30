@@ -1,5 +1,14 @@
 # ProjectBro Patch Notes
 
+## 0.9.10 (December 30, 2026)
+- Keywords such as Soak, Dipped Item, Mutation or Shield are now underlined in descriptions. Hover over them to see what they mean. Weapon sets have square tags with blades, item playstyles have round tags.
+- New main menu: three animated backgrounds, one for each map, new logo, one consistent button style, smooth transitions.
+- You can now save a run and continue it later, alone, with two players on one PC and online. The game saves automatically, or use Save and Quit in the pause menu. Online, the host continues the run from the lobby.
+- Debug menu: the pause menu (or F5) now lists all items, so you can give or take any of them. Runs where you use it do not count toward unlocks.
+- Fixed a crash for the joining player when the host left.
+- 23 Bros have new looks. Rudy is now a real dog, Anna an octopus, Robby a robot, Bruno a bomb and Trixie wears a witch hat, so no two Bros are just recolors anymore.
+- Four risk items have lower maximums: Galactic Empire +44% damage, Red Flag +24% damage, Dark Energy +24% attack speed, Bottomless Barrel +26 HP.
+
 ## 0.9.9 (December 29, 2026)
 - Risk cards at level-up have 50% harsher drawbacks, and the money card gives slightly less money.
 - Co-op stays together after a run: online you both return to the lobby, locally you go straight back to choosing Bros. Ending a run no longer disconnects you, and the pause menu has its own button to leave co-op.

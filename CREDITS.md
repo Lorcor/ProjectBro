@@ -2,7 +2,7 @@
 
 | Name | Autor | Link | Lizenz | Ordner |
 |---|---|---|---|---|
-| Free CC0 Modular Animated Vector Characters 2D | rgsdev | https://opengameart.org/content/free-cc0-modular-animated-vector-characters-2d | CC0 | assets/sprites, assets/ground, Symbol assets/icon.png und tools/release/icon.ico |
+| Free CC0 Modular Animated Vector Characters 2D | rgsdev | https://opengameart.org/content/free-cc0-modular-animated-vector-characters-2d | CC0 | assets/sprites, assets/menu (Hauptmenü, gebaut mit tools/menu_art), assets/ground, Symbol assets/icon.png und tools/release/icon.ico |
 | Symbole von game-icons.net | siehe unten | https://game-icons.net, https://github.com/game-icons/icons | CC BY 3.0 (einzelne CC0) | assets/icons, Körper vieler Monster in assets/sprites/enemies_*.png und big_*.png |
 | Particle Pack | Kenney | https://opengameart.org/content/particle-pack-80-sprites | CC0 | assets/fx |
 | Interface Sounds | Kenney | https://opengameart.org/content/interface-sounds | CC0 | assets/audio |
@@ -27,7 +27,7 @@
 | 100 metal and wood SFX | rubberduck | https://opengameart.org/content/100-cc0-metal-and-wood-sfx | CC0 | assets/audio (Auswahl: tools/build_sounds.py) |
 | Input Prompts 1.5A | Kenney | https://opengameart.org/content/input-prompts, https://kenney.nl/assets/input-prompts | CC0 | assets/prompts |
 | Lilita One | Juan Montoreano | https://fonts.google.com/specimen/Lilita+One | SIL OFL 1.1 | assets/fonts |
-| Waffen, Geschosse, Kleidung, Rucksack, Fäuste, Item-Icons, Geschütze, Helfer | selbst gebaut (Blender) | tools/weapon_art | eigen | assets/weapons, assets/wear, assets/items, assets/helpers |
+| Köpfe, Frisuren und Kopfsachen von 23 Bros, Waffen, Geschosse, Kleidung, Rucksack, Fäuste, Item-Icons, Geschütze, Helfer | selbst gebaut (Blender) | tools/weapon_art | eigen | assets/weapons, assets/wear, assets/items, assets/helpers, assets/sprites |
 | Karten: Böden, Zäune, Umgebung, Planeten | selbst gebaut (Blender) | tools/map_art | eigen | assets/maps |
 
 ## Pflicht-Namensnennung (CC BY 3.0)
@@ -35,7 +35,7 @@ Icons von Lorc, Delapouite, Seregacthtuf, Skoll, Priorblue, Sbed, Lucasms, Willd
 Änderungen (auch bei den Elite- und Bossbildern in assets/sprites/big_*.png): freigestellt, eingefärbt, mit Kontur versehen, zu Monstern zusammengesetzt.
 
 ## Bearbeitung
-Geladene Assets sind nur zugeschnitten, skaliert, gedreht, eingefärbt und zusammengesetzt. Für Waffen, Kleidung, Item-Icons und Karten gab es kein passendes Paket, sie sind mit Erlaubnis der Projektleitung in Blender gebaut (render.py, render_wear.py, render_items.py, Zuordnung mit build_index.py).
+Geladene Assets sind nur zugeschnitten, skaliert, gedreht, eingefärbt und zusammengesetzt. Für Waffen, Kleidung, eigene Bro-Köpfe, Item-Icons und Karten gab es kein passendes Paket, sie sind mit Erlaubnis der Projektleitung in Blender gebaut (render.py, render_wear.py, render_items.py, Zuordnung mit build_index.py).
 Der Gegnerbogen entsteht mit tools/compose_monsters.py, die Bros mit tools/compose_sprites.py, die Daten mit tools/build_content.gd.
 
 Musik: teils nach OGG gewandelt, Stille am Anfang oder Ende abgeschnitten.
