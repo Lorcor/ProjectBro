@@ -1,5 +1,13 @@
 # ProjectBro Patch Notes
 
+## 0.9.15 (December 30, 2026)
+- For now, only Insane can be selected and it is unlocked for everyone, while we tune the balance there. Saved runs on other difficulties can still be finished.
+- Bros are now listed in the order you unlock them, everywhere from the selection screen to the compendium.
+- Hover each underlined keyword on its own to see just that explanation.
+- HP regeneration is now called "HP Regen" and shown per second everywhere: items, level-ups, sets and Bros. Its strength is unchanged.
+- Removed the damage type label next to the starting weapon in the Bro selection.
+- No wave brings more than two elite enemies anymore.
+
 ## 0.9.14 (December 30, 2026)
 - 20 enemies got their own moves: burgers stomp, donuts come flying back, traffic lights all rush on green, robots fold shut, UFOs drop bombs, green aliens surround you, and more. Every attack is announced before it hits.
 - Items, pets and turrets now show their damage with the stats they scale with, e.g. Damage 20, 50% Tech, 70% Melee. Weapons show their scaling percentage too. Capped items show the uncapped value in plain brackets.
