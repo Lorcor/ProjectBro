@@ -1,5 +1,9 @@
 # ProjectBro Patch Notes
 
+## 0.10.7 (December 31, 2026)
+- Local co-op: picking your bros now looks just like online co-op. Bros, starting gear, difficulty and map are all on one screen. Move past the top or bottom row of bros to reach the difficulty and the maps.
+- Supernova now gets the bonus from "Explosions deal X% more damage".
+
 ## 0.10.6 (December 31, 2026)
 - Local co-op: the split-screen level-up is much bigger now, with four large cards in two rows and your stats in their own tab, just like in the shop. Chests are bigger too, and nothing gets cut off at the bottom anymore.
 
