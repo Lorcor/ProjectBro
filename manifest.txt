@@ -1,4 +1,4 @@
-version	0.10.3
+version	0.10.4
 launcher	4db9b4a95cb1784b8dcc616a05e35972737ed8fdcbbe11fdfb71ab8b24fb69e7	100864
 part	assets	356075b909240e32fe3531e6f18fae42b4377c4f8ddcf92076bb00aca9080cde	6507957
 file	assets	18765	.godot/imported/LilitaOne-Regular.ttf-3fc5417b202255ea31131e19ae8ead4f.fontdata
@@ -619,7 +619,7 @@ part	big-zoe-hut-b4b5	603b856bf827edb070641a051e719399e00389dc16c39b2af19215377b
 file	big-zoe-hut-b4b5	352974	.godot/imported/zoe_hut.png-336e42bee29e7f17d62144fb485196d8.ctex
 part	big-zoe-portraet-c0f1	01439f3f953ee45b7b6e4e053e6d6e358adcb3367417938bd54c6a6b65e006fd	133652
 file	big-zoe-portraet-c0f1	942500	.godot/imported/zoe_portraet.png-f4bb66dc30784170b4d11addc19ee125.bptc.ctex
-part	code	c557c7535363d9d78d7d5392ffadce8ba062b94d8ba61565012d661d680a2341	1112091
+part	code	2fe155a0333204cc7d97aa8695f509e5a380bc75d5c1ce722bd4ecabb5342bec	1112143
 file	code	47	.godot/extension_list.cfg
 file	code	31887	.godot/global_script_class_cache.cfg
 file	code	20320	.godot/uid_cache.bin
@@ -848,7 +848,7 @@ file	code	1972	scripts/run/ground_marks.gdc
 file	code	55	scripts/run/hard_event_kinds.gd.remap
 file	code	13030	scripts/run/hard_event_kinds.gdc
 file	code	57	scripts/run/insane_event_kinds.gd.remap
-file	code	8264	scripts/run/insane_event_kinds.gdc
+file	code	8277	scripts/run/insane_event_kinds.gdc
 file	code	48	scripts/run/item_pool.gd.remap
 file	code	5498	scripts/run/item_pool.gdc
 file	code	45	scripts/run/orders.gd.remap
@@ -866,7 +866,7 @@ file	code	5447	scripts/run/run_tracker.gdc
 file	code	51	scripts/run/runaway_view.gd.remap
 file	code	2642	scripts/run/runaway_view.gdc
 file	code	50	scripts/run/shadow_view.gd.remap
-file	code	3176	scripts/run/shadow_view.gdc
+file	code	3211	scripts/run/shadow_view.gdc
 file	code	47	scripts/run/sky_view.gd.remap
 file	code	2871	scripts/run/sky_view.gdc
 file	code	50	scripts/run/spawn_marks.gd.remap
@@ -1036,7 +1036,7 @@ file	code	502	shaders/ground_marks.gdshader
 file	code	2423	shaders/molten.gdshader
 file	code	788	shaders/screen_edge.gdshader
 file	code	2705	shaders/yard_glow.gdshader
-part	content	1bc751a738fd9c240a558307f4562afc58a129c51ca8301e448a814eacc5dd51	1132775
+part	content	2ec2791234166ce2d2d27fe362d4543814c7696ad898f84e087df51234c6fe2b	1132779
 file	content	928	.godot/exported/133200997/export-0068c354416a7c19ea54ca501efc5b9f-kabelbinder.res
 file	content	1038	.godot/exported/133200997/export-00c35103f4e7db7cbc6727ed23c5b4c5-eisenfaust.res
 file	content	702	.godot/exported/133200997/export-00e695d5616c2d420212bd6ee32341c0-kill_grill_pizza_pate.res

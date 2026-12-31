@@ -1,5 +1,8 @@
 # ProjectBro Patch Notes
 
+## 0.10.4 (December 31, 2026)
+- Shadow Run: shadows are now exactly as big as your bro and about 15% slower than you.
+
 ## 0.10.3 (December 31, 2026)
 - Local co-op: chests, level-up and shop now run at the same time. The screen splits in two and each player picks and buys on their own half with their own device. The next wave starts once both are done, and until then you can go back to shopping.
 - More money during runs on Insane and Brocalypse, about 17% more in total (measured with test bots, solo). The fixed bonus after each wave is also a bit higher on every difficulty.
