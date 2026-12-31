@@ -1,5 +1,8 @@
 # ProjectBro Patch Notes
 
+## 0.10.5 (December 31, 2026)
+- Local co-op: the split-screen shop is bigger, and your stats now have their own tab. Switch tabs with RB on a controller, T for the left player or J for the right player on a shared keyboard. You can rebind the button in the settings.
+
 ## 0.10.4 (December 31, 2026)
 - Shadow Run: shadows are now exactly as big as your bro and about 15% slower than you.
 
