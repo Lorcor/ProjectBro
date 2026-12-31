@@ -1,5 +1,19 @@
 # ProjectBro Patch Notes
 
+## 0.10.0 (December 31, 2026)
+- New: the Bro Yard, your home between runs. Play now takes you there first. Walk around, build and upgrade the barbecue, the workshop, the bros' flat and the trophy corner with material you bring back from runs, and take up to 3 yard powers into a run. Every power has a catch, and the more you take, the bigger the horde.
+- New: a story. Goo has turned the bosses mean. Clear each map up to wave 20, then up to wave 25. Beaten bosses become friends again and move into your yard, and the first boss of a map helps you against the second by freezing it for a moment.
+- Maps now open one after the other: Grill Party, Junkyard, Bros in Space. Maps you have already played stay open.
+- New: Home Game. The old horde of a boss wants him back and attacks your yard. Defend it for 5 short waves, your buildings and bros fight with you (solo only).
+- New difficulty above Insane: Brocalypse. It opens after a full win on Insane. Not tougher enemies, but bigger hordes, squads from both sides, and bosses that rage from the start.
+- You change your bro in the yard, in the bros' flat. New profiles start with Kevin only for the first run.
+- The 2 Players button moved from the main menu to the screen after Play. Switch between 1 and 2 players at the top.
+- The leaderboard has its own lists for Brocalypse. Home Games do not count, and yard powers are off in challenge runs.
+- Balancing after about 2,000 automatic test runs on Insane. Weaker: Ida, Alex, Kai, Mike, Bruno and Dieter. Stronger: Dora, Chris, Zoe, Bea, Mia, Vera, Toni and Anna. One-Hand Enno now starts with Frying Pan or Meat Fork instead of the tongs, because he needs a weapon that hits several enemies.
+- Weapons: Grill Tongs and Pipe Wrench hit up to two enemies in a line. Car Battery and Satellite do more damage, Hot Cheese and Glowing Coal a bit less.
+- Events: the minibosses of Double Trouble and Cage Fight have less HP, and Raids are a bit smaller.
+- The challenge One of a Kind gives +60% damage instead of +30%.
+
 ## 0.9.20 (December 31, 2026)
 - New: 15 challenge runs. Each one has a fixed bro and its own rules. Play them solo, with two players or online, with the new Challenges button in the main menu.
 - New: online leaderboard with the best time to wave 25 and the highest endless wave, solo and for two. Hover over a name to see bro, weapons, items and stats. You only appear there if you enter a name, and you can delete it anytime.
