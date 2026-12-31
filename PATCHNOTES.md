@@ -1,5 +1,11 @@
 # ProjectBro Patch Notes
 
+## 0.10.3 (December 31, 2026)
+- Local co-op: chests, level-up and shop now run at the same time. The screen splits in two and each player picks and buys on their own half with their own device. The next wave starts once both are done, and until then you can go back to shopping.
+- More money during runs on Insane and Brocalypse, about 17% more in total (measured with test bots, solo). The fixed bonus after each wave is also a bit higher on every difficulty.
+- Three items that were unlocked from the start by mistake in 0.10.2 have an unlock goal again. If you already have them, you keep them.
+- Life Steal and healing from hits and kills can now restore up to 10 HP per second together, instead of 1 HP plus 1% of your HP.
+
 ## 0.10.2 (December 31, 2026)
 - Compendium: unlock single things for testing (weapons, items, bros, Goo, maps, bosses, difficulty 6) and lock them again. Your real progress stays untouched.
 - Bro Yard: signs hang above the buildings and pop up only when you walk up to them.
