@@ -1,4 +1,4 @@
-version	0.10.5
+version	0.10.6
 launcher	4db9b4a95cb1784b8dcc616a05e35972737ed8fdcbbe11fdfb71ab8b24fb69e7	100864
 part	assets	356075b909240e32fe3531e6f18fae42b4377c4f8ddcf92076bb00aca9080cde	6507957
 file	assets	18765	.godot/imported/LilitaOne-Regular.ttf-3fc5417b202255ea31131e19ae8ead4f.fontdata
@@ -581,10 +581,10 @@ part	big-synthwave-house-d14b	43a04cbd86153c26117e1f218fe410de569b52c93caf2431ce
 file	big-synthwave-house-d14b	1264209	.godot/imported/synthwave_house.ogg-7d3c1db009260b2d45a4129640360d73.oggvorbisstr
 part	big-technological-menace-9702	c204d5f59788ab4a5e9b2dc1a6ac68d7f5f04f810152abe223c07b4d9fec83b2	1564545
 file	big-technological-menace-9702	1608207	.godot/imported/technological_menace.ogg-b55730d3a8cff55728b0f557b8da2e2c.oggvorbisstr
-part	big-texts-6262	1c562ba60b8ff0115c0301f6beea74c0a840758129acef30f09fa5846b7d6359	95664
-file	big-texts-6262	341037	locale/texts.en.translation
-part	big-texts-cf95	5b86d953e666e8eb0a7d8b83445c91e06f7ce555b9e7940518056409b05ab990	63116
-file	big-texts-cf95	351241	locale/texts.de.translation
+part	big-texts-6262	ba67ab869f56976c27b8d51ce9253d5f4d0a29c648043d501740ea5dc0d2a165	95702
+file	big-texts-6262	341119	locale/texts.en.translation
+part	big-texts-cf95	6ef5aaa7f113ae09db9616378f6d165692a9f56c4a8dd08a7c5981a4e8a4dc51	63133
+file	big-texts-cf95	351333	locale/texts.de.translation
 part	big-toni-829d	7bffcd3dd5fd399a9712d1849dfb47c1ca36af84bdfe47cb62a1c337b18e7102	985267
 file	big-toni-829d	7747380	.godot/imported/toni.png-dda223e6e6d889b5677e472c7a55a2f0.bptc.ctex
 part	big-toni-glas-a26c	8c003b78d398ecf30d79d9c6d13f68f997d63c704d5197c4960c11be06a82b7c	321549
@@ -619,10 +619,10 @@ part	big-zoe-hut-b4b5	603b856bf827edb070641a051e719399e00389dc16c39b2af19215377b
 file	big-zoe-hut-b4b5	352974	.godot/imported/zoe_hut.png-336e42bee29e7f17d62144fb485196d8.ctex
 part	big-zoe-portraet-c0f1	01439f3f953ee45b7b6e4e053e6d6e358adcb3367417938bd54c6a6b65e006fd	133652
 file	big-zoe-portraet-c0f1	942500	.godot/imported/zoe_portraet.png-f4bb66dc30784170b4d11addc19ee125.bptc.ctex
-part	code	567c61fe4b3d45690bf4a0619956eda4df73cad3fbddbd4bebc99ed5d4cea016	1115326
+part	code	f57b1525aa2eea5947f8b83ed85acd88930f58825c311b3926f09f22b56fb078	1120457
 file	code	47	.godot/extension_list.cfg
-file	code	31887	.godot/global_script_class_cache.cfg
-file	code	20320	.godot/uid_cache.bin
+file	code	32229	.godot/global_script_class_cache.cfg
+file	code	20403	.godot/uid_cache.bin
 file	code	564	addons/godotsteam/godotsteam.gdextension
 file	code	81	locale/texts.csv.import
 file	code	1805	project.binary
@@ -892,15 +892,17 @@ file	code	5540	scripts/ui/bro_detail.gdc
 file	code	54	scripts/ui/challenge_screen.gd.remap
 file	code	5908	scripts/ui/challenge_screen.gdc
 file	code	50	scripts/ui/chest_screen.gd.remap
-file	code	4296	scripts/ui/chest_screen.gdc
+file	code	4555	scripts/ui/chest_screen.gdc
 file	code	48	scripts/ui/compendium.gd.remap
 file	code	11948	scripts/ui/compendium.gdc
 file	code	53	scripts/ui/continue_screen.gd.remap
 file	code	3080	scripts/ui/continue_screen.gdc
 file	code	47	scripts/ui/coop_desk.gd.remap
-file	code	4078	scripts/ui/coop_desk.gdc
+file	code	3974	scripts/ui/coop_desk.gdc
 file	code	49	scripts/ui/coop_screen.gd.remap
 file	code	11103	scripts/ui/coop_screen.gdc
+file	code	47	scripts/ui/desk_tabs.gd.remap
+file	code	1316	scripts/ui/desk_tabs.gdc
 file	code	49	scripts/ui/dev_overlay.gd.remap
 file	code	1084	scripts/ui/dev_overlay.gdc
 file	code	46	scripts/ui/dev_tool.gd.remap
@@ -942,7 +944,7 @@ file	code	3656	scripts/ui/leaderboard_name.gdc
 file	code	56	scripts/ui/leaderboard_screen.gd.remap
 file	code	9992	scripts/ui/leaderboard_screen.gdc
 file	code	53	scripts/ui/level_up_screen.gd.remap
-file	code	6393	scripts/ui/level_up_screen.gdc
+file	code	9372	scripts/ui/level_up_screen.gdc
 file	code	47	scripts/ui/lobby_bar.gd.remap
 file	code	3353	scripts/ui/lobby_bar.gdc
 file	code	47	scripts/ui/main_menu.gd.remap
@@ -975,9 +977,11 @@ file	code	12263	scripts/ui/select_screen.gdc
 file	code	53	scripts/ui/settings_screen.gd.remap
 file	code	15017	scripts/ui/settings_screen.gdc
 file	code	49	scripts/ui/shop_screen.gd.remap
-file	code	31848	scripts/ui/shop_screen.gdc
+file	code	30385	scripts/ui/shop_screen.gdc
 file	code	50	scripts/ui/stat_sources.gd.remap
 file	code	4828	scripts/ui/stat_sources.gdc
+file	code	48	scripts/ui/stats_page.gd.remap
+file	code	1573	scripts/ui/stats_page.gdc
 file	code	51	scripts/ui/telemetry_ask.gd.remap
 file	code	2269	scripts/ui/telemetry_ask.gdc
 file	code	54	scripts/ui/telemetry_choice.gd.remap
@@ -1036,7 +1040,7 @@ file	code	502	shaders/ground_marks.gdshader
 file	code	2423	shaders/molten.gdshader
 file	code	788	shaders/screen_edge.gdshader
 file	code	2705	shaders/yard_glow.gdshader
-part	content	1bc751a738fd9c240a558307f4562afc58a129c51ca8301e448a814eacc5dd51	1132775
+part	content	91e74221bfcd89a4106e2f6f11d9cbc2c44ec332395667377e69136212a64537	1132796
 file	content	928	.godot/exported/133200997/export-0068c354416a7c19ea54ca501efc5b9f-kabelbinder.res
 file	content	1038	.godot/exported/133200997/export-00c35103f4e7db7cbc6727ed23c5b4c5-eisenfaust.res
 file	content	702	.godot/exported/133200997/export-00e695d5616c2d420212bd6ee32341c0-kill_grill_pizza_pate.res
@@ -1897,7 +1901,7 @@ file	content	693	.godot/exported/133200997/export-bd6fec1d134a4c91722dec11ab3722
 file	content	767	.godot/exported/133200997/export-bd8d34c09ba386ff33d7e7039fe6c9e8-bro_set_mia.res
 file	content	701	.godot/exported/133200997/export-be2765311b663b2ea510417109cbdbad-kill_all_irre_rakete.res
 file	content	701	.godot/exported/133200997/export-be2a62baba11677cefb5bd538c8cee6d-kill_grill_partywespe.res
-file	content	5565	.godot/exported/133200997/export-be3188e6869d439d67238f800f57a1d7-03_stats.res
+file	content	5611	.godot/exported/133200997/export-be3188e6869d439d67238f800f57a1d7-03_stats.res
 file	content	944	.godot/exported/133200997/export-be81c1254841ceaaa284a8b9f75ca98f-campingstuhl.res
 file	content	721	.godot/exported/133200997/export-be88415158936b729f2b7a350d141ca8-bro_wave_paul.res
 file	content	719	.godot/exported/133200997/export-bebc6db1995a2cae5a54590c3dafc07e-laserkristall.res

@@ -1,5 +1,8 @@
 # ProjectBro Patch Notes
 
+## 0.10.6 (December 31, 2026)
+- Local co-op: the split-screen level-up is much bigger now, with four large cards in two rows and your stats in their own tab, just like in the shop. Chests are bigger too, and nothing gets cut off at the bottom anymore.
+
 ## 0.10.5 (December 31, 2026)
 - Local co-op: the split-screen shop is bigger, and your stats now have their own tab. Switch tabs with RB on a controller, T for the left player or J for the right player on a shared keyboard. You can rebind the button in the settings.
 
