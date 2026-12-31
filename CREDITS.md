@@ -29,6 +29,7 @@
 | Lilita One | Juan Montoreano | https://fonts.google.com/specimen/Lilita+One | SIL OFL 1.1 | assets/fonts |
 | Köpfe, Frisuren und Kopfsachen von 23 Bros, Waffen, Geschosse, Kleidung, Rucksack, Fäuste, Item-Icons, Geschütze, Helfer | selbst gebaut (Blender) | tools/weapon_art | eigen | assets/weapons, assets/wear, assets/items, assets/helpers, assets/sprites |
 | Karten: Böden, Zäune, Umgebung, Planeten | selbst gebaut (Blender) | tools/map_art | eigen | assets/maps |
+| Bro-Hof: Gebäude, Deko, Boden | selbst gebaut (Blender) | tools/map_art (render_yard.py, yard_floor.py) | eigen | assets/yard, data/yard_floor.res |
 
 ## Pflicht-Namensnennung (CC BY 3.0)
 Icons von Lorc, Delapouite, Seregacthtuf, Skoll, Priorblue, Sbed, Lucasms, Willdabeast, Quoting, Faithtoken, Darkzaitzev, Rihlsul, Badges, Cathelineau, Carl Olsen, Caro Asercion, Zeromancer, Various Artists, John Redman, Guard13007, https://game-icons.net, https://creativecommons.org/licenses/by/3.0/

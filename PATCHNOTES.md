@@ -1,5 +1,26 @@
 # ProjectBro Patch Notes
 
+## 0.10.1 (December 31, 2026)
+- The button in the story and the pause menu now says Continue instead of Resume.
+- After the opening story your first run starts right away. The Bro Yard comes after it.
+- You now pick your bro in an overview in the bros' flat, no longer by walking up to them in the yard.
+- Red spawn circles no longer move: enemies appear exactly where the circle is, even if you stand on it.
+- Sack of Bottles: the bonus of +2% bottles per 3 waves no longer has a cap. You can still only own one.
+- The Bro Yard is redrawn in full sharpness, with new ground. The opening story now has moving pictures.
+- Goo now unlocks after your first win in wave 25 on any map, instead of a win on every map.
+- The horde now attacks your Bro Yard on its own after you beat the boss in wave 25. You keep your whole build from that run, but the horde is much stronger. The Home Game button in the yard is gone. As a pair, the horde waits until you visit the yard alone.
+- Click the bros in the yard, they have something to say.
+- Events: removed Sticky Bomb. Locked On now fires at the spot you are standing on. Shadow Run has three faster shadows that cut you off. Surrounded: remaining enemies vanish when the time is up.
+- Run reports (only if you said yes) now include your stats, new items and weapon damage for every wave, and when invincibility was used. You can also turn them on in the middle of a run. The privacy policy is updated.
+- Fixed being slowed all the time near Frost Cones: only the frost ring itself slows you now, for 0.8 seconds and at most every 3.5 seconds. If several things slow you, only the strongest counts.
+- The first boss fight of each map in wave 20 now has no time limit: the wave ends when the boss falls. After that wave 20 is a normal timed wave again.
+- Bro Yard: every upgrade now says what it gives you, buildings stand out with a bright outline, and buildings you have not built yet are ruins.
+- Bros, clothes, items, weapons, helpers, enemies and bosses are redrawn in a much higher resolution, sharp up to 4K. This update is bigger than usual (roughly 90 MB for the pictures), and the game now needs about 500 MB more disk space.
+- The first three shops always offer two weapons. From the sixth shop on you see clearly fewer weapons. One is still guaranteed while you have a free slot.
+- Insane and Brocalypse: normal enemies hit harder, about 12% in wave 9 and 20 to 27% from wave 14 on. Their projectiles stay about as strong as before, and the first waves hardly change.
+- All items cost 10% less. Legendary weapons cost 25% less.
+- Insane and Brocalypse: more money per bottle in the late waves, rising from wave 15 to about 23% more from wave 19 on.
+
 ## 0.10.0 (December 31, 2026)
 - New: the Bro Yard, your home between runs. Play now takes you there first. Walk around, build and upgrade the barbecue, the workshop, the bros' flat and the trophy corner with material you bring back from runs, and take up to 3 yard powers into a run. Every power has a catch, and the more you take, the bigger the horde.
 - New: a story. Goo has turned the bosses mean. Clear each map up to wave 20, then up to wave 25. Beaten bosses become friends again and move into your yard, and the first boss of a map helps you against the second by freezing it for a moment.

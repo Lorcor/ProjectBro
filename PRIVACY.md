@@ -7,7 +7,7 @@ Deutsche Fassung unten.
 
 ## Run reports (only if you say yes)
 The game asks once, after your first run. If you do not answer, or say no, nothing is collected.
-- **Game data:** Bro, map, difficulty, solo or co-op, waves, weapons, items, stats, money, kills, duration, how the run ended, game version, and whether it ended in a crash.
+- **Game data:** Bro, map, difficulty, solo or co-op, waves, weapons, items, stats, money, kills, duration, hits taken, what hit you, and whether and when invincibility or other development tools were used, how the run ended, game version, and whether it ended in a crash.
 - **PC data (separate choice in the settings, off by default):** FPS and stutters, load per frame, graphics card and driver, processor, memory, Windows version, resolution, refresh rate, graphics settings, language.
 - **Never included:** your name, Steam account, files, or an ID that recognizes you or your PC. In online co-op a report only covers your own Bro.
 - **When:** reports are kept on your PC and sent together when you quit the game. If that fails, they are sent at the next start.
@@ -35,7 +35,7 @@ You can ask for access, correction, deletion or restriction, object, receive you
 
 ## Berichte über Runs (nur wenn du Ja sagst)
 Das Spiel fragt einmal, nach deinem ersten Run. Antwortest du nicht oder mit Nein, wird nichts gesammelt.
-- **Spielwerte:** Bro, Karte, Stufe, allein oder Koop, Wellen, Waffen, Items, Werte, Geld, Kills, Dauer, Ausgang des Runs, Spielversion und ob das Spiel abgestürzt ist.
+- **Spielwerte:** Bro, Karte, Stufe, allein oder Koop, Wellen, Waffen, Items, Werte, Geld, Kills, Dauer, erlittene Treffer, was dich getroffen hat, ob und wann Unverwundbarkeit oder andere Development-Tools benutzt wurden, Ausgang des Runs, Spielversion und ob das Spiel abgestürzt ist.
 - **PC-Daten (eigene Auswahl in den Einstellungen, von Anfang an aus):** FPS und Ruckler, Last je Bild, Grafikkarte und Treiber, Prozessor, Arbeitsspeicher, Windows-Version, Auflösung, Bildrate des Monitors, Grafikeinstellungen, Sprache.
 - **Nie dabei:** dein Name, Steam-Konto, Dateien oder eine Kennung, an der man dich oder deinen PC wiedererkennt. Im Online-Koop steht nur dein eigener Bro im Bericht.
 - **Wann:** Die Berichte liegen auf deinem PC und gehen zusammen raus, wenn du das Spiel beendest. Klappt das nicht, beim nächsten Start.
