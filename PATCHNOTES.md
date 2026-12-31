@@ -1,5 +1,17 @@
 # ProjectBro Patch Notes
 
+## 0.9.20 (December 31, 2026)
+- New: 15 challenge runs. Each one has a fixed bro and its own rules. Play them solo, with two players or online, with the new Challenges button in the main menu.
+- New: online leaderboard with the best time to wave 25 and the highest endless wave, solo and for two. Hover over a name to see bro, weapons, items and stats. You only appear there if you enter a name, and you can delete it anytime.
+- New: after your first run the game asks once if it may send how your runs went, to help with balancing. Nothing is sent unless you say yes, and you can change it in Settings, Gameplay. Details are in the privacy policy (PRIVACY.md).
+- Item stats now show just the number and the symbol. Hover over the symbol to see which stat it is. In quick item tooltips, press E to show all names.
+- Blackout and Doomsday are now pitch black outside your light, and your light reaches further.
+- Legendary items: drawbacks are roughly halved and most bonuses are slightly higher.
+- Muscle Shirt: the melee damage per 8 HP no longer has a cap. It also gives more HP, slows you less, and you can only own one.
+- Hats, glasses and other items now sit correctly on all 27 bros.
+- Goo: the special effect now only works for the weapon you dipped 4 times, not its whole set. Selling a dipped weapon gives back half of the money you spent on dipping. Combining keeps a finished effect.
+- Fixed pale icicle-like streaks flying across the arena: the trail of a shot was drawn in the wrong place. Nails, caps and other thrown things now pull a short, warm trail right behind them.
+
 ## 0.9.19 (December 31, 2026)
 - Fixed short freezes in the first wave on the first launch. The game now prepares all effects while it starts, so the very first launch can take a few seconds longer.
 
