@@ -1,5 +1,17 @@
 # ProjectBro Patch Notes
 
+## 0.10.2 (December 31, 2026)
+- Compendium: unlock single things for testing (weapons, items, bros, Goo, maps, bosses, difficulty 6) and lock them again. Your real progress stays untouched.
+- Bro Yard: signs hang above the buildings and pop up only when you walk up to them.
+- Cleaned up the map edges: fence corners fit, nothing floats in space anymore, and enemies stay inside the fence.
+- The question about sending run reports now comes at the first start instead of after your first run.
+- The ground of all maps is much sharper, including on 4K screens.
+- All weapons and projectiles redrawn in a softer style. The parasol stays upright while it circles.
+- Crown, chef's hat, antenna and monocle fit better, especially on Rudi. New pictures of Susi and Kai in the main menu.
+- Removed 21 items that were nearly the same as another one, for example Targeting Computer and Spirit Level (Target stays) or Blood Sausage (Garlic Bread stays). Saved runs still load, removed items simply disappear from them.
+- Shadow Run: shadows do less damage in the early waves and reach full strength in wave 11.
+- Balancing after about 450 automatic test runs. Stronger: Toni, Bea, Dora and the Satellite. A bit weaker: Kai, Dieter, Ida, Glowing Coal and Hot Cheese.
+
 ## 0.10.1 (December 31, 2026)
 - The button in the story and the pause menu now says Continue instead of Resume.
 - After the opening story your first run starts right away. The Bro Yard comes after it.
