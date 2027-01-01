@@ -1,5 +1,8 @@
 # ProjectBro Patch Notes
 
+## 0.11.1 (January 1, 2027)
+- Spy Satellite (space map): no more than 6 at the same time. Wave 12 was far harder there than on the other maps.
+
 ## 0.11.0 (January 1, 2027)
 **Menus and controls**
 - Controller and keyboard now always move to what you would expect, in every menu. WASD works there too.
