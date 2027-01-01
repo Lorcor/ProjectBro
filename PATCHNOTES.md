@@ -1,5 +1,8 @@
 # ProjectBro Patch Notes
 
+## 0.10.9 (January 1, 2027)
+- Local co-op: picking a starting weapon now shows its full stats in your own panel. With a mouse, hover over any starting weapon or item to see what it does.
+
 ## 0.10.8 (January 1, 2027)
 - Removed the Frenzy event. Saved runs still load, other events take its place.
 - Doomsday no longer includes Frenzy: it is now darkness and impacts only. Enemies there are no longer faster and no longer drop twice as much.
