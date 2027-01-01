@@ -1,4 +1,4 @@
-version	0.10.10
+version	0.10.11
 launcher	4db9b4a95cb1784b8dcc616a05e35972737ed8fdcbbe11fdfb71ab8b24fb69e7	100864
 part	assets	356075b909240e32fe3531e6f18fae42b4377c4f8ddcf92076bb00aca9080cde	6507957
 file	assets	18765	.godot/imported/LilitaOne-Regular.ttf-3fc5417b202255ea31131e19ae8ead4f.fontdata
@@ -581,10 +581,10 @@ part	big-synthwave-house-d14b	43a04cbd86153c26117e1f218fe410de569b52c93caf2431ce
 file	big-synthwave-house-d14b	1264209	.godot/imported/synthwave_house.ogg-7d3c1db009260b2d45a4129640360d73.oggvorbisstr
 part	big-technological-menace-9702	c204d5f59788ab4a5e9b2dc1a6ac68d7f5f04f810152abe223c07b4d9fec83b2	1564545
 file	big-technological-menace-9702	1608207	.godot/imported/technological_menace.ogg-b55730d3a8cff55728b0f557b8da2e2c.oggvorbisstr
-part	big-texts-6262	8fd6e31f34fbc42aa251346bd27e99976a62208950ebc2065b41e45842aefa35	95474
-file	big-texts-6262	340273	locale/texts.en.translation
-part	big-texts-cf95	4614e32349affff585e1e62db38f077e4bff0535c16d2092b400667e79e47bc2	62985
-file	big-texts-cf95	350426	locale/texts.de.translation
+part	big-texts-6262	d1f58e9cd8edbde93f858d2dca173f669793fad4c7fc8db930ac022c17d674dc	98737
+file	big-texts-6262	351656	locale/texts.en.translation
+part	big-texts-cf95	f8d3354eb713504563df421dcb281f15515e6ef8a713104717f91132dae43e0c	65035
+file	big-texts-cf95	362031	locale/texts.de.translation
 part	big-toni-829d	7bffcd3dd5fd399a9712d1849dfb47c1ca36af84bdfe47cb62a1c337b18e7102	985267
 file	big-toni-829d	7747380	.godot/imported/toni.png-dda223e6e6d889b5677e472c7a55a2f0.bptc.ctex
 part	big-toni-glas-a26c	8c003b78d398ecf30d79d9c6d13f68f997d63c704d5197c4960c11be06a82b7c	321549
@@ -619,7 +619,7 @@ part	big-zoe-hut-b4b5	603b856bf827edb070641a051e719399e00389dc16c39b2af19215377b
 file	big-zoe-hut-b4b5	352974	.godot/imported/zoe_hut.png-336e42bee29e7f17d62144fb485196d8.ctex
 part	big-zoe-portraet-c0f1	01439f3f953ee45b7b6e4e053e6d6e358adcb3367417938bd54c6a6b65e006fd	133652
 file	big-zoe-portraet-c0f1	942500	.godot/imported/zoe_portraet.png-f4bb66dc30784170b4d11addc19ee125.bptc.ctex
-part	code	e7c91d15613bdd8432ca2fab3fd8b826e61eac452e0d2afae878fd9f94ca3afb	1129966
+part	code	aa02b8a8a1c85a71910d2fb91cc9c60fdf041b6cbdc9c023e120de508eb9132e	1130186
 file	code	47	.godot/extension_list.cfg
 file	code	32401	.godot/global_script_class_cache.cfg
 file	code	20447	.godot/uid_cache.bin
@@ -764,7 +764,7 @@ file	code	303	scripts/data/wiki_page.gdc
 file	code	49	scripts/data/wiki_part.gd.remap
 file	code	244	scripts/data/wiki_part.gdc
 file	code	58	scripts/data/yard_building_data.gd.remap
-file	code	476	scripts/data/yard_building_data.gdc
+file	code	440	scripts/data/yard_building_data.gdc
 file	code	55	scripts/data/yard_floor_data.gd.remap
 file	code	199	scripts/data/yard_floor_data.gdc
 file	code	56	scripts/data/yard_ground_data.gd.remap
@@ -808,7 +808,7 @@ file	code	24424	scripts/net/net_view.gdc
 file	code	49	scripts/net/steam_link.gd.remap
 file	code	4326	scripts/net/steam_link.gdc
 file	code	55	scripts/player/effect_engine.gd.remap
-file	code	14579	scripts/player/effect_engine.gdc
+file	code	15017	scripts/player/effect_engine.gdc
 file	code	52	scripts/player/health_bar.gd.remap
 file	code	2278	scripts/player/health_bar.gdc
 file	code	48	scripts/player/player.gd.remap
@@ -818,7 +818,7 @@ file	code	11998	scripts/player/player_gear.gdc
 file	code	54	scripts/player/player_input.gd.remap
 file	code	406	scripts/player/player_input.gdc
 file	code	54	scripts/player/player_state.gd.remap
-file	code	9784	scripts/player/player_state.gdc
+file	code	9779	scripts/player/player_state.gdc
 file	code	50	scripts/run/arena_event.gd.remap
 file	code	1801	scripts/run/arena_event.gdc
 file	code	49	scripts/run/arena_view.gd.remap
@@ -834,7 +834,7 @@ file	code	1335	scripts/run/campaign.gdc
 file	code	50	scripts/run/event_kinds.gd.remap
 file	code	18962	scripts/run/event_kinds.gdc
 file	code	45	scripts/run/events.gd.remap
-file	code	6350	scripts/run/events.gdc
+file	code	6802	scripts/run/events.gdc
 file	code	53	scripts/run/fire_wall_view.gd.remap
 file	code	4272	scripts/run/fire_wall_view.gdc
 file	code	46	scripts/run/goo_dip.gd.remap
@@ -856,7 +856,7 @@ file	code	10763	scripts/run/orders.gdc
 file	code	49	scripts/run/path_guess.gd.remap
 file	code	1542	scripts/run/path_guess.gdc
 file	code	42	scripts/run/run.gd.remap
-file	code	31550	scripts/run/run.gdc
+file	code	31719	scripts/run/run.gdc
 file	code	49	scripts/run/run_report.gd.remap
 file	code	9136	scripts/run/run_report.gdc
 file	code	47	scripts/run/run_save.gd.remap
@@ -1009,7 +1009,7 @@ file	code	4198	scripts/yard/home/home_house.gdc
 file	code	55	scripts/yard/home/home_props.gd.remap
 file	code	1577	scripts/yard/home/home_props.gdc
 file	code	44	scripts/yard/yard.gd.remap
-file	code	4336	scripts/yard/yard.gdc
+file	code	4319	scripts/yard/yard.gdc
 file	code	49	scripts/yard/yard_boss.gd.remap
 file	code	1486	scripts/yard/yard_boss.gdc
 file	code	48	scripts/yard/yard_bro.gd.remap
@@ -1023,17 +1023,17 @@ file	code	538	scripts/yard/yard_ground.gdc
 file	code	50	scripts/yard/yard_lines.gd.remap
 file	code	5650	scripts/yard/yard_lines.gdc
 file	code	48	scripts/yard/yard_map.gd.remap
-file	code	3789	scripts/yard/yard_map.gdc
+file	code	3709	scripts/yard/yard_map.gdc
 file	code	50	scripts/yard/yard_panel.gd.remap
-file	code	8801	scripts/yard/yard_panel.gdc
+file	code	8899	scripts/yard/yard_panel.gdc
 file	code	50	scripts/yard/yard_power.gd.remap
 file	code	3429	scripts/yard/yard_power.gdc
 file	code	50	scripts/yard/yard_props.gd.remap
-file	code	6247	scripts/yard/yard_props.gdc
+file	code	6119	scripts/yard/yard_props.gdc
 file	code	51	scripts/yard/yard_screen.gd.remap
-file	code	11612	scripts/yard/yard_screen.gdc
+file	code	11469	scripts/yard/yard_screen.gdc
 file	code	49	scripts/yard/yard_sign.gd.remap
-file	code	2866	scripts/yard/yard_sign.gdc
+file	code	2392	scripts/yard/yard_sign.gdc
 file	code	4350	shaders/enemy.gdshader
 file	code	952	shaders/enemy_shadow.gdshader
 file	code	224	shaders/flat_color.gdshader
@@ -1042,7 +1042,7 @@ file	code	502	shaders/ground_marks.gdshader
 file	code	2423	shaders/molten.gdshader
 file	code	788	shaders/screen_edge.gdshader
 file	code	2705	shaders/yard_glow.gdshader
-part	content	01637b1fbe444abc71518dec70183720b18d793b7e5589d126a2bb7aed214162	1131893
+part	content	c36683340e5bc85c428b202077136204495427f9aafcb12d4f63410ed6e18c46	1137751
 file	content	928	.godot/exported/133200997/export-0068c354416a7c19ea54ca501efc5b9f-kabelbinder.res
 file	content	1038	.godot/exported/133200997/export-00c35103f4e7db7cbc6727ed23c5b4c5-eisenfaust.res
 file	content	702	.godot/exported/133200997/export-00e695d5616c2d420212bd6ee32341c0-kill_grill_pizza_pate.res
@@ -1300,7 +1300,7 @@ file	content	689	.godot/exported/133200997/export-3bcb510d543e8935940bf243bc2cce
 file	content	818	.godot/exported/133200997/export-3c10b854c27774381c95b9b90958f0a7-bro_wins_mia.res
 file	content	764	.godot/exported/133200997/export-3c2bef460921a76e4700c3101ebb1f52-bro_set_stefan.res
 file	content	736	.godot/exported/133200997/export-3c63255dd96db066e2a63727808a195e-kosmonautenbart.res
-file	content	584	.godot/exported/133200997/export-3c921997ccf4da318927751ade1761da-08_goo_bottich.res
+file	content	2975	.godot/exported/133200997/export-3c921997ccf4da318927751ade1761da-08_goo_bottich.res
 file	content	619	.godot/exported/133200997/export-3ca8a9f1aeb728fcc0ce6783315fa2d8-bruno.res
 file	content	693	.godot/exported/133200997/export-3d6d2109b08872027d31ecfba65e0ffd-25_grill_wuehlkartoffel.res
 file	content	1009	.godot/exported/133200997/export-3d7d63aa2f7bab9c587a7364bc4f08d4-zwillingssonne.res
@@ -1324,7 +1324,7 @@ file	content	746	.godot/exported/133200997/export-4348e7b2029dbdb8271b053f0eb890
 file	content	704	.godot/exported/133200997/export-434d68c617f9480e96ed6fd00506a6e8-kill_grill_springbrezel.res
 file	content	984	.godot/exported/133200997/export-4355993f1f0606e535e72f5d41eb0849-stativ.res
 file	content	1066	.godot/exported/133200997/export-43c20d59ea90e28b964a4a7d049ccaef-pure_hitze.res
-file	content	590	.godot/exported/133200997/export-43f0733be405a26c25e4f286204dc954-09_planschbecken.res
+file	content	3138	.godot/exported/133200997/export-43f0733be405a26c25e4f286204dc954-09_planschbecken.res
 file	content	930	.godot/exported/133200997/export-43f8cb3cefc81ed112e9ae5240444b3b-31_grill_der_glutgrill.res
 file	content	749	.godot/exported/133200997/export-4431ef312a9ecf71afc452b98a32bd2d-49_schrott_leckende_zapfsaeule.res
 file	content	703	.godot/exported/133200997/export-449297a373ab7c1fe47cdd8a92f6ca7a-rerolls@grill.res
@@ -1347,7 +1347,7 @@ file	content	608	.godot/exported/133200997/export-48fcd8171c45e6d5e1bf507fc65cb9
 file	content	715	.godot/exported/133200997/export-491b6b3e8daa16c2205a91c0770728fa-kill_schrott_schrillwecker.res
 file	content	710	.godot/exported/133200997/export-49443769f8e4c7861449c309c5c14e9e-kill_schrott_rote_ampel.res
 file	content	985	.godot/exported/133200997/export-4965f6e6bffa9cdfc969c80e76637f7c-rostwasser.res
-file	content	1612	.godot/exported/133200997/export-499e9ef75c9d6cc64c21cd055461189e-11_raketenrampe.res
+file	content	3328	.godot/exported/133200997/export-499e9ef75c9d6cc64c21cd055461189e-11_raketenrampe.res
 file	content	1077	.godot/exported/133200997/export-49a4510d81d3c977135a8ee7e150a0b9-handyhalter.res
 file	content	856	.godot/exported/133200997/export-4a1dbcbe185bd39fb7c786506ace4731-letzter_gruss.res
 file	content	1098	.godot/exported/133200997/export-4a30c524eec225480e8bb498720d706c-unzerstoerbarer_kuehlschrank.res
@@ -1506,7 +1506,7 @@ file	content	1017	.godot/exported/133200997/export-696cbd6bfd95a6404398c03aac9fc
 file	content	974	.godot/exported/133200997/export-6995cd343d61e3ecd22d3ebb01366b7f-stossdaempfer.res
 file	content	733	.godot/exported/133200997/export-69d05418e3bede501b4c9f932f35d589-bro_level_dieter.res
 file	content	722	.godot/exported/133200997/export-6a6987c1298846d9229f280f5f10707e-bro_level_piet.res
-file	content	5202	.godot/exported/133200997/export-6ac1b78437b14ca027bca19d6ee4f570-01_grill.res
+file	content	5191	.godot/exported/133200997/export-6ac1b78437b14ca027bca19d6ee4f570-01_grill.res
 file	content	824	.godot/exported/133200997/export-6b95422844571a09ec52224878f2fb44-hits_taken@schrott.res
 file	content	1010	.godot/exported/133200997/export-6c155a14e570d80dd1658632a709a919-verbeulter_eimer.res
 file	content	718	.godot/exported/133200997/export-6ca75ad1b7f8e74abc11cc10ea752505-bro_wave_toni.res
@@ -1547,7 +1547,7 @@ file	content	458	.godot/exported/133200997/export-73982c67bde61454188fdbd90e7dc1
 file	content	1018	.godot/exported/133200997/export-73e193b0f5ce3d5fb78a248688830833-notfall_klon.res
 file	content	714	.godot/exported/133200997/export-7426edd8a935de74413a14d898695d51-mini_satellit.res
 file	content	1087	.godot/exported/133200997/export-743744484d07dbf672fad53b478ad176-buys@schrott.res
-file	content	713	.godot/exported/133200997/export-74419fa11411a2516e18ab85ec9b51ff-03_wg.res
+file	content	702	.godot/exported/133200997/export-74419fa11411a2516e18ab85ec9b51ff-03_wg.res
 file	content	675	.godot/exported/133200997/export-74667ad666abcfab9745e5fc103d21e1-radio_ohne_sender.res
 file	content	740	.godot/exported/133200997/export-74c0eda526358782d34e67007fc382bd-wachhund_attrappe.res
 file	content	1027	.godot/exported/133200997/export-74d73919aed3088d4e51e0c5883f5f02-schutzengel.res
@@ -1596,7 +1596,7 @@ file	content	764	.godot/exported/133200997/export-7c634f7d6c9aa4ff9fb61bd1f90319
 file	content	1024	.godot/exported/133200997/export-7ccf9866aac5809343f903ed061e7465-geldklammer.res
 file	content	676	.godot/exported/133200997/export-7ce3c0461f8117b77ca381d251719f58-rabattmarke.res
 file	content	622	.godot/exported/133200997/export-7ce8ad4468c37347fc5f923efa45b83c-65_all_gruenling.res
-file	content	3173	.godot/exported/133200997/export-7d27520de5f9263c644ab2fe61e646b2-19_yard.res
+file	content	3779	.godot/exported/133200997/export-7d27520de5f9263c644ab2fe61e646b2-19_yard.res
 file	content	861	.godot/exported/133200997/export-7d3667972a27f832ac8cedaf4cb12981-reifenstapel.res
 file	content	664	.godot/exported/133200997/export-7d443bd99c7b952c847e7aa0c38db144-rueckspiegel.res
 file	content	1037	.godot/exported/133200997/export-7d7e936950b4b4e9fe219cc564bbde17-kranhaken.res
@@ -1610,7 +1610,7 @@ file	content	802	.godot/exported/133200997/export-7e9d00f6e093560abf8373fb9b6f01
 file	content	684	.godot/exported/133200997/export-7e9d3bd7d272c176f19f42de0c5ab682-frost.res
 file	content	787	.godot/exported/133200997/export-7f4509ef5ceb60d6a2cd261b177cb391-steakmesser_set.res
 file	content	881	.godot/exported/133200997/export-7f72156c00d1999407d5e5035938c617-im_visier.res
-file	content	1460	.godot/exported/133200997/export-7fe399a9d0615b2791dcc3f4f0ce08f6-05_kiosk.res
+file	content	3304	.godot/exported/133200997/export-7fe399a9d0615b2791dcc3f4f0ce08f6-05_kiosk.res
 file	content	826	.godot/exported/133200997/export-80a62409b2fd92e1cc51ebb52038bac4-orders_hunt@schrott.res
 file	content	691	.godot/exported/133200997/export-80db78d6faaef630f1a8f21619b50d30-02_grill_chili_flitzer.res
 file	content	887	.godot/exported/133200997/export-80de12933eeafcd1189593f04c0be879-27_grill_kaesekoloss.res
@@ -1652,7 +1652,7 @@ file	content	904	.godot/exported/133200997/export-884d7627e997e7334f5da0119cfcd9
 file	content	1074	.godot/exported/133200997/export-885a656bb995425b5c2d67c146541e1a-orders@grill.res
 file	content	970	.godot/exported/133200997/export-8866905446ae7cf7899ae60ff9e72a04-flohmarktkiste.res
 file	content	661	.godot/exported/133200997/export-892871eafdc765e1a1c0b4935ca3d923-47_schrott_rohrratte.res
-file	content	1662	.godot/exported/133200997/export-8988a533464c15e930ecdb86efa87681-07_schrottpresse.res
+file	content	3383	.godot/exported/133200997/export-8988a533464c15e930ecdb86efa87681-07_schrottpresse.res
 file	content	1168	.godot/exported/133200997/export-89f8a6f0db3f0ea9d64de259baaaef1a-diskokugel.res
 file	content	739	.godot/exported/133200997/export-8a48fa88ece25bf9464fda79ba8afae7-metalldetektor.res
 file	content	696	.godot/exported/133200997/export-8a6e221fbb4620ea21808c71daae542f-38_schrott_autowrack.res
@@ -1663,7 +1663,7 @@ file	content	499	.godot/exported/133200997/export-8acaccfeaeffae03bc1a3b8450c923
 file	content	894	.godot/exported/133200997/export-8b2fc02cb6a3db28b5075ec1443c1f40-29_grill_pizza_pate.res
 file	content	966	.godot/exported/133200997/export-8b63a9bba5a3a4bc2e8a56762f84e705-rerolls@all.res
 file	content	724	.godot/exported/133200997/export-8bb3c55821d60d75a288cd5d549bc545-bro_level_robbi.res
-file	content	587	.godot/exported/133200997/export-8bfd8b71112b169563081741a61be2aa-12_gewaechshaus.res
+file	content	2830	.godot/exported/133200997/export-8bfd8b71112b169563081741a61be2aa-12_gewaechshaus.res
 file	content	996	.godot/exported/133200997/export-8c0869d3feba958207f71884b18f6b2d-gammastrahlen.res
 file	content	847	.godot/exported/133200997/export-8c27a905e0882fc84cd4875d713be92b-style_goo.res
 file	content	1076	.godot/exported/133200997/export-8c47dcb9f2f178794e9415638f7a93cf-weltuntergangsgrill.res
@@ -1738,7 +1738,7 @@ file	content	757	.godot/exported/133200997/export-9d30fe1de4f2d7a84aacf860d5cbb3
 file	content	891	.godot/exported/133200997/export-9db0f67ade63563a9def6b8aefba89a5-02_grill_first.res
 file	content	1003	.godot/exported/133200997/export-9dbf5acbcab4b0deae47ab84035742c3-letzte_bratwurst.res
 file	content	732	.godot/exported/133200997/export-9dc8fc2548cff4940da5f56ad0c3ac99-bro_level_chris.res
-file	content	3274	.godot/exported/133200997/export-9df2019ddc765b6b0978ccdb9bfb6426-02_werkstatt.res
+file	content	3263	.godot/exported/133200997/export-9df2019ddc765b6b0978ccdb9bfb6426-02_werkstatt.res
 file	content	718	.godot/exported/133200997/export-9e215aacffb0ee7f49855d337e0669ed-geisterchili.res
 file	content	499	.godot/exported/133200997/export-9e2a4a2256f343865fb994a4559de4aa-feuer.res
 file	content	890	.godot/exported/133200997/export-9e759d98dae65486305d79ecf6c30b8d-meteorschleuder.res
@@ -1815,7 +1815,7 @@ file	content	886	.godot/exported/133200997/export-abd5412a374fe387aec060ba9c7057
 file	content	858	.godot/exported/133200997/export-ac50eaacee7033bed1a2f540375a0761-damage_nahkampf@schrott.res
 file	content	703	.godot/exported/133200997/export-aca9f9b2373becb17b5182315a8e1ec4-papierflieger.res
 file	content	855	.godot/exported/133200997/export-acfd7694f030444fc41962b3146a4b02-stufe_2.res
-file	content	1639	.godot/exported/133200997/export-ad30d8740ecceb52e79bb436548709a8-10_funkstation.res
+file	content	3487	.godot/exported/133200997/export-ad30d8740ecceb52e79bb436548709a8-10_funkstation.res
 file	content	761	.godot/exported/133200997/export-ad54f7bed5eb930d25420dbfd964dd23-bro_style_flo.res
 file	content	1005	.godot/exported/133200997/export-adc78bf1e3a64f0ad22f783efcbac310-foerderband.res
 file	content	814	.godot/exported/133200997/export-ae040fdfc7134c2b276d0793a732f5ec-bro_wins_susi.res
@@ -1847,7 +1847,7 @@ file	content	727	.godot/exported/133200997/export-b353dabb8db72156d72bf819e7145d
 file	content	904	.godot/exported/133200997/export-b36aa04e6cb41e2656f3bd0e72dc1f9c-chaostage.res
 file	content	743	.godot/exported/133200997/export-b4443698f5b21e9330b53a793cb1e0e6-montagehandschuhe.res
 file	content	962	.godot/exported/133200997/export-b47ec52addfa297d40a106de45d1b733-kometenschweif.res
-file	content	581	.godot/exported/133200997/export-b49834a16f548ae7b381fe534d06b831-06_stammtisch.res
+file	content	2440	.godot/exported/133200997/export-b49834a16f548ae7b381fe534d06b831-06_stammtisch.res
 file	content	698	.godot/exported/133200997/export-b49ff7305c7f734a1f55ead958853590-final.res
 file	content	983	.godot/exported/133200997/export-b4a7a90fcafc7645c387a2bdd402fc44-weltraumschrott.res
 file	content	1033	.godot/exported/133200997/export-b4d39a32194084ad5415b6e503d8e03a-explosives_altoel.res
@@ -2057,7 +2057,7 @@ file	content	735	.godot/exported/133200997/export-e03b0c2194d41a66a90146eeccc4fe
 file	content	811	.godot/exported/133200997/export-e04a3bd9b2d88b531169b2e3a7bf001b-bro_wins_piet.res
 file	content	905	.godot/exported/133200997/export-e04d86b7756e134d4c34ef55b1d9a05c-pruefplakette.res
 file	content	978	.godot/exported/133200997/export-e07788134fef87536179f3dd40307605-traubenzucker.res
-file	content	7453	.godot/exported/133200997/export-e0aea8ca40676705941b276e1bafd98f-04_trophaeen.res
+file	content	7442	.godot/exported/133200997/export-e0aea8ca40676705941b276e1bafd98f-04_trophaeen.res
 file	content	703	.godot/exported/133200997/export-e1474d38549e22565d38b0ea2879281a-kill_schrott_pfanddieb.res
 file	content	649	.godot/exported/133200997/export-e1583f7b386183f27a7ae371d35688e7-fernglas.res
 file	content	1062	.godot/exported/133200997/export-e15c2f377493c2eed867f062277c103d-intergalaktischer_kredit.res

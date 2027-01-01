@@ -1,5 +1,10 @@
 # ProjectBro Patch Notes
 
+## 0.10.11 (January 1, 2027)
+- Bro Yard: the last eight buildings can now be rebuilt and upgraded: Kiosk, Regulars' Table, Scrap Press, Goo Vat, Paddling Pool, Radio Station, Rocket Ramp and Greenhouse.
+- 24 new yard powers, one for every upgrade level. Each building has its own theme, and every power has a small catch.
+- The Regulars' Table still tells the story again: use the button in its window.
+
 ## 0.10.10 (January 1, 2027)
 - Local co-op: a bro no longer gets stuck when a controller changes its number, for example after continuing a saved run or reconnecting. Hold a direction for half a second on an unused controller or the keyboard and it takes over the bro whose device is silent.
 - If you share PC data, reports now also show whether stutters come from the game itself or from waiting for the screen.
