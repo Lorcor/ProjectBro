@@ -1,5 +1,9 @@
 # ProjectBro Patch Notes
 
+## 0.10.10 (January 1, 2027)
+- Local co-op: a bro no longer gets stuck when a controller changes its number, for example after continuing a saved run or reconnecting. Hold a direction for half a second on an unused controller or the keyboard and it takes over the bro whose device is silent.
+- If you share PC data, reports now also show whether stutters come from the game itself or from waiting for the screen.
+
 ## 0.10.9 (January 1, 2027)
 - Local co-op: picking a starting weapon now shows its full stats in your own panel. With a mouse, hover over any starting weapon or item to see what it does.
 
