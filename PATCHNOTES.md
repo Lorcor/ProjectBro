@@ -1,5 +1,12 @@
 # ProjectBro Patch Notes
 
+## 0.10.13 (January 1, 2027)
+- Co-op is fairer: enemies deal 20% more damage than solo instead of 40%. Announced attacks, events and bosses no longer hit harder in co-op.
+- Co-op: when one of you is knocked over, far fewer new enemies show up until the next wave.
+- Co-op: each of you now gets 90% of event and task rewards instead of 50%.
+- You earn about 10% more bottles in every wave, solo and in co-op, plus 2 extra after each wave.
+- The bottle rain event drops fewer bottles in early waves.
+
 ## 0.10.12 (January 1, 2027)
 - Cactus Kai: the damage bonus from Armor (+2% per 3 Armor) no longer has a limit. It used to stop at +8%.
 

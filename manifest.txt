@@ -1,4 +1,4 @@
-version	0.10.12
+version	0.10.13
 launcher	4db9b4a95cb1784b8dcc616a05e35972737ed8fdcbbe11fdfb71ab8b24fb69e7	100864
 part	assets	356075b909240e32fe3531e6f18fae42b4377c4f8ddcf92076bb00aca9080cde	6507957
 file	assets	18765	.godot/imported/LilitaOne-Regular.ttf-3fc5417b202255ea31131e19ae8ead4f.fontdata
@@ -581,10 +581,10 @@ part	big-synthwave-house-d14b	43a04cbd86153c26117e1f218fe410de569b52c93caf2431ce
 file	big-synthwave-house-d14b	1264209	.godot/imported/synthwave_house.ogg-7d3c1db009260b2d45a4129640360d73.oggvorbisstr
 part	big-technological-menace-9702	c204d5f59788ab4a5e9b2dc1a6ac68d7f5f04f810152abe223c07b4d9fec83b2	1564545
 file	big-technological-menace-9702	1608207	.godot/imported/technological_menace.ogg-b55730d3a8cff55728b0f557b8da2e2c.oggvorbisstr
-part	big-texts-6262	f303f47cd9999abea2614be07818e5b32b3bdb0e4152eaa7b0a83a07a6e96e7f	98729
-file	big-texts-6262	351629	locale/texts.en.translation
-part	big-texts-cf95	921715db988fdcde1efcb1b36af1a2715f2aebe09ede318576c9c14dc7d10b07	65034
-file	big-texts-cf95	361999	locale/texts.de.translation
+part	big-texts-6262	2408ccc5cc10873a0e1cb6b3f749e9bdfe96c6f76236f11fb1b21f97c1b12f5d	98792
+file	big-texts-6262	351842	locale/texts.en.translation
+part	big-texts-cf95	99fed83c4bf59d843ea2606fdd937ba48c71c993e1b365914a2a53017cfbfa54	65069
+file	big-texts-cf95	362221	locale/texts.de.translation
 part	big-toni-829d	7bffcd3dd5fd399a9712d1849dfb47c1ca36af84bdfe47cb62a1c337b18e7102	985267
 file	big-toni-829d	7747380	.godot/imported/toni.png-dda223e6e6d889b5677e472c7a55a2f0.bptc.ctex
 part	big-toni-glas-a26c	8c003b78d398ecf30d79d9c6d13f68f997d63c704d5197c4960c11be06a82b7c	321549
@@ -619,7 +619,7 @@ part	big-zoe-hut-b4b5	603b856bf827edb070641a051e719399e00389dc16c39b2af19215377b
 file	big-zoe-hut-b4b5	352974	.godot/imported/zoe_hut.png-336e42bee29e7f17d62144fb485196d8.ctex
 part	big-zoe-portraet-c0f1	01439f3f953ee45b7b6e4e053e6d6e358adcb3367417938bd54c6a6b65e006fd	133652
 file	big-zoe-portraet-c0f1	942500	.godot/imported/zoe_portraet.png-f4bb66dc30784170b4d11addc19ee125.bptc.ctex
-part	code	f96815fada0ce3feca2760b8cd80b65f44021e6bc4345f2238ead22ed39d5f51	1130187
+part	code	af9e0ef9ee8fb921cace0e4b20b8765d868d6a6d5e8b120cb4f50201e2a89f92	1131049
 file	code	47	.godot/extension_list.cfg
 file	code	32401	.godot/global_script_class_cache.cfg
 file	code	20447	.godot/uid_cache.bin
@@ -820,7 +820,7 @@ file	code	406	scripts/player/player_input.gdc
 file	code	54	scripts/player/player_state.gd.remap
 file	code	9779	scripts/player/player_state.gdc
 file	code	50	scripts/run/arena_event.gd.remap
-file	code	1801	scripts/run/arena_event.gdc
+file	code	1823	scripts/run/arena_event.gdc
 file	code	49	scripts/run/arena_view.gd.remap
 file	code	8924	scripts/run/arena_view.gdc
 file	code	49	scripts/run/atmosphere.gd.remap
@@ -832,7 +832,7 @@ file	code	3075	scripts/run/boss_friend.gdc
 file	code	47	scripts/run/campaign.gd.remap
 file	code	1335	scripts/run/campaign.gdc
 file	code	50	scripts/run/event_kinds.gd.remap
-file	code	18962	scripts/run/event_kinds.gdc
+file	code	19179	scripts/run/event_kinds.gdc
 file	code	45	scripts/run/events.gd.remap
 file	code	6802	scripts/run/events.gdc
 file	code	53	scripts/run/fire_wall_view.gd.remap
@@ -852,11 +852,11 @@ file	code	8277	scripts/run/insane_event_kinds.gdc
 file	code	48	scripts/run/item_pool.gd.remap
 file	code	5498	scripts/run/item_pool.gdc
 file	code	45	scripts/run/orders.gd.remap
-file	code	10763	scripts/run/orders.gdc
+file	code	10780	scripts/run/orders.gdc
 file	code	49	scripts/run/path_guess.gd.remap
 file	code	1542	scripts/run/path_guess.gdc
 file	code	42	scripts/run/run.gd.remap
-file	code	31719	scripts/run/run.gdc
+file	code	31996	scripts/run/run.gdc
 file	code	49	scripts/run/run_report.gd.remap
 file	code	9136	scripts/run/run_report.gdc
 file	code	47	scripts/run/run_save.gd.remap
@@ -880,7 +880,7 @@ file	code	381	scripts/run/tuning.gdc
 file	code	45	scripts/run/warmup.gd.remap
 file	code	4108	scripts/run/warmup.gdc
 file	code	51	scripts/run/wave_spawner.gd.remap
-file	code	8690	scripts/run/wave_spawner.gdc
+file	code	8868	scripts/run/wave_spawner.gdc
 file	code	51	scripts/story/story_data.gd.remap
 file	code	364	scripts/story/story_data.gdc
 file	code	52	scripts/story/story_layer.gd.remap
@@ -999,7 +999,7 @@ file	code	1816	scripts/ui/wave_meter.gdc
 file	code	50	scripts/ui/wave_preview.gd.remap
 file	code	1976	scripts/ui/wave_preview.gdc
 file	code	48	scripts/ui/wiki_facts.gd.remap
-file	code	6979	scripts/ui/wiki_facts.gdc
+file	code	6994	scripts/ui/wiki_facts.gdc
 file	code	47	scripts/ui/wiki_view.gd.remap
 file	code	3701	scripts/ui/wiki_view.gdc
 file	code	54	scripts/yard/home/home_game.gd.remap
@@ -1042,7 +1042,7 @@ file	code	502	shaders/ground_marks.gdshader
 file	code	2423	shaders/molten.gdshader
 file	code	788	shaders/screen_edge.gdshader
 file	code	2705	shaders/yard_glow.gdshader
-part	content	052109898b2069ec978d22951bddffcf578b5a20d4cc6a5ad2006858fa6d940f	1137735
+part	content	6261af5fc5c4acfe4b8fc2c94f2030f2a56ecc36fe2c00a43e81a73d499f70c8	1137783
 file	content	928	.godot/exported/133200997/export-0068c354416a7c19ea54ca501efc5b9f-kabelbinder.res
 file	content	1038	.godot/exported/133200997/export-00c35103f4e7db7cbc6727ed23c5b4c5-eisenfaust.res
 file	content	702	.godot/exported/133200997/export-00e695d5616c2d420212bd6ee32341c0-kill_grill_pizza_pate.res
@@ -1276,7 +1276,7 @@ file	content	706	.godot/exported/133200997/export-34eaa486527e3dcf10a59842fb3cf9
 file	content	1667	.godot/exported/133200997/export-34f2068464a900547d0098595e00976a-bea.res
 file	content	605	.godot/exported/133200997/export-360a41989cb0702c4620902904d67c54-mike.res
 file	content	454	.godot/exported/133200997/export-360e592abc9c0bafeece5c18167e3e81-glueck.res
-file	content	2363	.godot/exported/133200997/export-366b0f694425e0aaa309e2558ddf982e-12_events.res
+file	content	2367	.godot/exported/133200997/export-366b0f694425e0aaa309e2558ddf982e-12_events.res
 file	content	1293	.godot/exported/133200997/export-368cf45c670560ba39c5d3138fedfec8-flo.res
 file	content	865	.godot/exported/133200997/export-369959be37c2c3351851fac0c4c7716e-92_all_gasriese.res
 file	content	1338	.godot/exported/133200997/export-36b41abff6ae1f3774e36d5158097f66-zoe.res
@@ -1401,7 +1401,7 @@ file	content	719	.godot/exported/133200997/export-549fb8e43950192ce318199545dffe
 file	content	665	.godot/exported/133200997/export-55112c5cd3786f5e77bb2520b640241c-eimer_glibber.res
 file	content	698	.godot/exported/133200997/export-5520cb493752f460c653e10052becbcd-kill_all_krabbelbande.res
 file	content	726	.godot/exported/133200997/export-55793bbd38a3b0e727d8cb8ab207213e-kill_schrott_die_schrottpresse.res
-file	content	3568	.godot/exported/133200997/export-55c9be26a7a3cf41c8ccb1828f116fc3-11_orders.res
+file	content	3572	.godot/exported/133200997/export-55c9be26a7a3cf41c8ccb1828f116fc3-11_orders.res
 file	content	713	.godot/exported/133200997/export-560161cdfc06a4a3657d0a4d1a1df868-schmierfett.res
 file	content	964	.godot/exported/133200997/export-567b63f821b58832cecb0a93d26fb3ee-wundertuete.res
 file	content	692	.godot/exported/133200997/export-57072c74e13aa1273215bec34eb6af24-74_all_taumelstrudel.res
@@ -2047,7 +2047,7 @@ file	content	920	.godot/exported/133200997/export-dd953cc65d5df98d59f2626414b259
 file	content	849	.godot/exported/133200997/export-de04e7118f2adba95868844eb5f916a5-style_boom.res
 file	content	657	.godot/exported/133200997/export-de1cfd3a0c3692e3e1707d2e1b4559c6-sternenstaub.res
 file	content	988	.godot/exported/133200997/export-de1eb4a8d82ed78987ae77cb85d3c9b8-fleischthron.res
-file	content	1736	.godot/exported/133200997/export-de61d5f4afe071c347f54a8e3aef4f46-21_coop.res
+file	content	1839	.godot/exported/133200997/export-de61d5f4afe071c347f54a8e3aef4f46-21_coop.res
 file	content	925	.godot/exported/133200997/export-def919d3afaa379836e3a8d1a0ec8d20-wuerfelzucker.res
 file	content	780	.godot/exported/133200997/export-df556840b05973b81db03e8fe854f303-falscher_alarm.res
 file	content	894	.godot/exported/133200997/export-dfa68e2b3acfab343124bceec3b29194-zwiebel.res
