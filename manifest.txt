@@ -1,4 +1,4 @@
-version	0.10.11
+version	0.10.12
 launcher	4db9b4a95cb1784b8dcc616a05e35972737ed8fdcbbe11fdfb71ab8b24fb69e7	100864
 part	assets	356075b909240e32fe3531e6f18fae42b4377c4f8ddcf92076bb00aca9080cde	6507957
 file	assets	18765	.godot/imported/LilitaOne-Regular.ttf-3fc5417b202255ea31131e19ae8ead4f.fontdata
@@ -581,10 +581,10 @@ part	big-synthwave-house-d14b	43a04cbd86153c26117e1f218fe410de569b52c93caf2431ce
 file	big-synthwave-house-d14b	1264209	.godot/imported/synthwave_house.ogg-7d3c1db009260b2d45a4129640360d73.oggvorbisstr
 part	big-technological-menace-9702	c204d5f59788ab4a5e9b2dc1a6ac68d7f5f04f810152abe223c07b4d9fec83b2	1564545
 file	big-technological-menace-9702	1608207	.godot/imported/technological_menace.ogg-b55730d3a8cff55728b0f557b8da2e2c.oggvorbisstr
-part	big-texts-6262	d1f58e9cd8edbde93f858d2dca173f669793fad4c7fc8db930ac022c17d674dc	98737
-file	big-texts-6262	351656	locale/texts.en.translation
-part	big-texts-cf95	f8d3354eb713504563df421dcb281f15515e6ef8a713104717f91132dae43e0c	65035
-file	big-texts-cf95	362031	locale/texts.de.translation
+part	big-texts-6262	f303f47cd9999abea2614be07818e5b32b3bdb0e4152eaa7b0a83a07a6e96e7f	98729
+file	big-texts-6262	351629	locale/texts.en.translation
+part	big-texts-cf95	921715db988fdcde1efcb1b36af1a2715f2aebe09ede318576c9c14dc7d10b07	65034
+file	big-texts-cf95	361999	locale/texts.de.translation
 part	big-toni-829d	7bffcd3dd5fd399a9712d1849dfb47c1ca36af84bdfe47cb62a1c337b18e7102	985267
 file	big-toni-829d	7747380	.godot/imported/toni.png-dda223e6e6d889b5677e472c7a55a2f0.bptc.ctex
 part	big-toni-glas-a26c	8c003b78d398ecf30d79d9c6d13f68f997d63c704d5197c4960c11be06a82b7c	321549
@@ -619,7 +619,7 @@ part	big-zoe-hut-b4b5	603b856bf827edb070641a051e719399e00389dc16c39b2af19215377b
 file	big-zoe-hut-b4b5	352974	.godot/imported/zoe_hut.png-336e42bee29e7f17d62144fb485196d8.ctex
 part	big-zoe-portraet-c0f1	01439f3f953ee45b7b6e4e053e6d6e358adcb3367417938bd54c6a6b65e006fd	133652
 file	big-zoe-portraet-c0f1	942500	.godot/imported/zoe_portraet.png-f4bb66dc30784170b4d11addc19ee125.bptc.ctex
-part	code	aa02b8a8a1c85a71910d2fb91cc9c60fdf041b6cbdc9c023e120de508eb9132e	1130186
+part	code	f96815fada0ce3feca2760b8cd80b65f44021e6bc4345f2238ead22ed39d5f51	1130187
 file	code	47	.godot/extension_list.cfg
 file	code	32401	.godot/global_script_class_cache.cfg
 file	code	20447	.godot/uid_cache.bin
@@ -1042,7 +1042,7 @@ file	code	502	shaders/ground_marks.gdshader
 file	code	2423	shaders/molten.gdshader
 file	code	788	shaders/screen_edge.gdshader
 file	code	2705	shaders/yard_glow.gdshader
-part	content	c36683340e5bc85c428b202077136204495427f9aafcb12d4f63410ed6e18c46	1137751
+part	content	052109898b2069ec978d22951bddffcf578b5a20d4cc6a5ad2006858fa6d940f	1137735
 file	content	928	.godot/exported/133200997/export-0068c354416a7c19ea54ca501efc5b9f-kabelbinder.res
 file	content	1038	.godot/exported/133200997/export-00c35103f4e7db7cbc6727ed23c5b4c5-eisenfaust.res
 file	content	702	.godot/exported/133200997/export-00e695d5616c2d420212bd6ee32341c0-kill_grill_pizza_pate.res
@@ -1419,7 +1419,7 @@ file	content	867	.godot/exported/133200997/export-591da20c42505d4857fc864bbf9757
 file	content	851	.godot/exported/133200997/export-594e37d827d7a77c0e4872cc6521c219-style_bolt.res
 file	content	957	.godot/exported/133200997/export-597f463e8d59dd27eccd4b1b6a0907c8-sternenflotte.res
 file	content	838	.godot/exported/133200997/export-59d3a530cc59022ceb57bdc0014d3264-fleischgabel.res
-file	content	1485	.godot/exported/133200997/export-59df8733670393efae3985713fd48dbf-kai.res
+file	content	1457	.godot/exported/133200997/export-59df8733670393efae3985713fd48dbf-kai.res
 file	content	900	.godot/exported/133200997/export-5a0843c145b37a74311a5fe4147bdce0-03_grill_second.res
 file	content	908	.godot/exported/133200997/export-5a1aa5462580c4e6e0e48b9dd25fabf2-trinkgeld.res
 file	content	697	.godot/exported/133200997/export-5a2e1ec92041df0d3ee8dba0613d8ac7-energydrink.res

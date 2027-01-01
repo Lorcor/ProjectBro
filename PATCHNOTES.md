@@ -1,5 +1,8 @@
 # ProjectBro Patch Notes
 
+## 0.10.12 (January 1, 2027)
+- Cactus Kai: the damage bonus from Armor (+2% per 3 Armor) no longer has a limit. It used to stop at +8%.
+
 ## 0.10.11 (January 1, 2027)
 - Bro Yard: the last eight buildings can now be rebuilt and upgraded: Kiosk, Regulars' Table, Scrap Press, Goo Vat, Paddling Pool, Radio Station, Rocket Ramp and Greenhouse.
 - 24 new yard powers, one for every upgrade level. Each building has its own theme, and every power has a small catch.
