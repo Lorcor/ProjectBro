@@ -1,5 +1,9 @@
 # ProjectBro Patch Notes
 
+## 0.10.8 (January 1, 2027)
+- Removed the Frenzy event. Saved runs still load, other events take its place.
+- Doomsday no longer includes Frenzy: it is now darkness and impacts only. Enemies there are no longer faster and no longer drop twice as much.
+
 ## 0.10.7 (December 31, 2026)
 - Local co-op: picking your bros now looks just like online co-op. Bros, starting gear, difficulty and map are all on one screen. Move past the top or bottom row of bros to reach the difficulty and the maps.
 - Supernova now gets the bonus from "Explosions deal X% more damage".
