@@ -1,5 +1,25 @@
 # ProjectBro Patch Notes
 
+## 0.11.2 (January 2, 2027)
+- Icy Ida now starts with the Cooler Box. Hot Cheese is still there to pick. The Cooler Box is now Common.
+- Area Size and Explosion Radius are now one stat: Area Size. It makes explosions, puddles, shockwaves and circling weapons bigger.
+- The horde attacks your yard on its own only after your very first win in wave 25. After that you decide: "Defend the yard" is on the win screen and in the Bro Yard, as often as you like.
+- Fire, poison and bleeding are much stronger, most of all in late waves. They now grow with every wave.
+- Online co-op: the crate screen now always fits on screen.
+- Late waves with lots of effects run much more smoothly.
+
+**Enemies and waves**
+- Fewer enemies, but each one is tougher and drops more money. They do not hit harder. Wave 19 is thinned out the most.
+- The bosses in wave 20 and 25 have about 20% more HP.
+- Wave 25 no longer ends the moment the boss falls. It runs until the timer is up.
+- Gooey enemies only appear once you have dipped something, and then become more common slowly.
+- Fixed: in the yard defence, some zombies stayed invulnerable and tore down the building.
+
+**Shop and stats**
+- The shop offers matching weapons less often.
+- Turret Attack Speed, Explosion Damage and similar bonuses now show up in your stats under Other.
+- Saving money is a little weaker, still without a cap: Bottle Pete gets +2% Damage per 10 saved (was 3%), Money Clip +1% Damage per 25 (was 2%), Intergalactic Loan +1% Money per 20 (was 2%).
+
 ## 0.11.1 (January 1, 2027)
 - Spy Satellite (space map): no more than 6 at the same time. Wave 12 was far harder there than on the other maps.
 
