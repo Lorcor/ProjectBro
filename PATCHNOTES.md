@@ -1,5 +1,40 @@
 # ProjectBro Patch Notes
 
+## 0.11.0 (January 1, 2027)
+**Menus and controls**
+- Controller and keyboard now always move to what you would expect, in every menu. WASD works there too.
+- Local co-op: each player has their own yellow frame. Yellow only means "selected". Weapons always have a light grey frame, and a plus shows what you can combine.
+- Stats come on two pages, with Goo at the top. Click your bro in the shop to see all their stats explained.
+- New: Back to Shop in the pause menu and after a defeat.
+- You can sell your last weapon, and delete a profile in the settings (main menu, Gameplay).
+- Online co-op: controllers should keep working while Steam is running.
+
+**Co-op and Bro Yard**
+- Start co-op from the Bro Yard, on one PC or online. Afterwards you return to the yard together and go straight into the next lobby.
+- Each player picks their own yard powers, now also on the bro select screen.
+- Local co-op: defend the yard together. The camera shows more of the arena around both bros.
+- Yard defence: easy waves make the horde angrier. It hits harder, brings more elites and pays more material.
+- Bro Flat: the second bro now gives half of their strengths.
+
+**Items**
+- Around 260 items rebalanced: higher rarity is now clearly stronger, Legendary most of all.
+- 14 new items with chickens, rams, penguins, UFOs and laser turrets.
+- "Per X" items no longer have a cap, but you can own only one of each.
+- Fewer, clearer item tags. Turrets, helpers and on-hit effects are explained when you hover over them.
+- Golden Wrench: more Tech Damage, less turret Attack Speed.
+
+**Bros, weapons and events**
+- Big Dieter, Speedy Flo, Chaos Chris, Bottle Pete, Pack Leader Rudy and Gooey Gabby: their "per X" bonuses no longer have a cap. Big Dieter now gets +2% Damage per 10 HP.
+- Every bro can start with a weapon that fits their playstyle, as far as one exists. New default weapons for Speedy Flo, Chaos Chris, Toxic Trixie, Icy Ida and Pack Leader Rudy.
+- Lug Wrench and Moon Rock hit harder and faster.
+- Risk upgrades: drawbacks cut in half.
+- The Floor Is Lava and Rolling Fire no longer show up in boss waves.
+- Fire no longer appears right under your feet.
+- Shop: 2 to 3 weapons after waves 1 to 3, then one at most.
+
+**Looks**
+- The Scrap Press has new, round gears that turn as it moves, and the Magnet Crane has a new magnet.
+
 ## 0.10.13 (January 1, 2027)
 - Co-op is fairer: enemies deal 20% more damage than solo instead of 40%. Announced attacks, events and bosses no longer hit harder in co-op.
 - Co-op: when one of you is knocked over, far fewer new enemies show up until the next wave.
