@@ -1,5 +1,20 @@
 # ProjectBro Patch Notes
 
+## 0.12.0 (January 2, 2027)
+**Items**
+- All items have been reworked and rebalanced. There are 468 now, and Legendary really means something: 40 instead of 83.
+- Damage from items no longer grows by itself with every wave. It grows with your stats instead: explosions with Explosion Damage, lightning and ice shards with Heat Damage, thorns with Armor.
+- Fire and poison get stronger with Heat Damage, bleeding with Melee Damage.
+- New stat: Explosion Damage. It boosts everything that explodes, from weapons and mines to items and pets.
+
+**Pets**
+- Helpers are now called pets, and they have their own stat: Pet Damage. Turrets still grow with Tech Damage.
+- Every pet also grows with a stat of its own, for example the guard dog with Melee Damage and the penguin with Move Speed. The wiki lists them all.
+- Tinker Toni, Pack Leader Rudy, Icy Ida, Boom Bruno, Beekeeper Bea and several yard powers were adjusted to match.
+
+**Fixed**
+- The end screen in local co-op fits on screen with the new stats.
+
 ## 0.11.3 (January 2, 2027)
 - Late waves run a bit faster: nothing outside the screen is drawn any more, and combat sounds cost less.
 - If you share run reports, they now also cover events, yard powers, healing, time in menus, and what you were offered and bought. The privacy policy lists it all. If you said no, nothing is collected.
