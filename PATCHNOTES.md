@@ -1,5 +1,12 @@
 # ProjectBro Patch Notes
 
+## 0.11.3 (January 2, 2027)
+- Late waves run a bit faster: nothing outside the screen is drawn any more, and combat sounds cost less.
+- If you share run reports, they now also cover events, yard powers, healing, time in menus, and what you were offered and bought. The privacy policy lists it all. If you said no, nothing is collected.
+- The event banner is now see-through, so you can still see your Bro and the enemies behind it.
+- Online co-op: new Split View button (V or right stick) for crates, level-ups and the shop, like in local co-op. During waves you now see the stats of both players again.
+- Online co-op: both players need version 0.11.3.
+
 ## 0.11.2 (January 2, 2027)
 - Icy Ida now starts with the Cooler Box. Hot Cheese is still there to pick. The Cooler Box is now Common.
 - Area Size and Explosion Radius are now one stat: Area Size. It makes explosions, puddles, shockwaves and circling weapons bigger.
